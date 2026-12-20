@@ -1,3 +1,6 @@
+| [← Previous: Robots](Robots) | Page 23 of 120 · Modules | [Next: Private mines →](Private-mines) |
+|:---|:---:|---:|
+
 Armor sets that grant multipliers, potion effects, and upgradeable tiers.
 
 Module id `armor` in `config.yml` · config `armor.yml`
@@ -70,3 +73,8 @@ Keys from the default `armor.yml`, with the comment written above each key. See 
 | `sets.voidwalker.upgrade`  | `(section)`                             |              |
 | `sets.voidwalker.pieces`   | `(section)`                             |              |
 | `sets.voidwalker.bonuses`  | `(section)`                             |              |
+
+---
+
+| [← Previous: Robots](Robots) | Page 23 of 120 · Modules | [Next: Private mines →](Private-mines) |
+|:---|:---:|---:|

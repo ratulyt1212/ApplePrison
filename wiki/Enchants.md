@@ -1,3 +1,6 @@
+| [← Previous: Discord](Discord) | Page 56 of 120 · Enchants | [Next: Customization guides →](Customization-guides) |
+|:---|:---:|---:|
+
 Every enchant is one file in enchants/. Its type: key picks the behaviour, so you can make a new enchant by copying a file.
 
 ## Make a new enchant without code
@@ -140,3 +143,8 @@ Global options are in `enchants.yml`: `only-in-mines`, `max-blocks-per-activatio
       currency: tokens
       amount: "(5 + level * 0.6) * power"
       target: SELF
+
+---
+
+| [← Previous: Discord](Discord) | Page 56 of 120 · Enchants | [Next: Customization guides →](Customization-guides) |
+|:---|:---:|---:|

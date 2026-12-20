@@ -1,3 +1,6 @@
+| [← Previous: Quests](Quests.md) | Page 26 of 120 · Modules | [Next: Shop →](Shop.md) |
+|:---|:---:|---:|
+
 Jobs: players join up to max-jobs jobs, earn job XP from that job's activities (any quest objective type, optionally narrowed: "MINE_BLOCK:diamond_ore"), level up for rewards and get a growing income boost on the job's currency. Data lives in the player profile: flag job:\<id\> when joined, counters job:\<id\>:xp (x100) and :lvl.
 
 Module id `jobs` in `config.yml` · config `jobs.yml`
@@ -79,3 +82,8 @@ Keys from the default `jobs.yml`, with the comment written above each key. See [
 | `jobs.engineer.xp`            | `(section)`                                                  |                                                                                                                                                                                                                                                                     |
 | `jobs.engineer.boost`         | `{target: tokens, per-level: 0.005}`                         |                                                                                                                                                                                                                                                                     |
 | `jobs.engineer.rewards`       | `(section)`                                                  |                                                                                                                                                                                                                                                                     |
+
+---
+
+| [← Previous: Quests](Quests.md) | Page 26 of 120 · Modules | [Next: Shop →](Shop.md) |
+|:---|:---:|---:|

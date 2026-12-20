@@ -1,3 +1,6 @@
+| [← Previous: Commands](Commands) | Page 5 of 120 · General | [Next: Placeholders →](Placeholders) |
+|:---|:---:|---:|
+
 Permission nodes declared in plugin.yml, plus the ones the code builds from config.
 
 ## Main groups
@@ -74,3 +77,8 @@ Show the 77 applecheats nodes
 
 
 `appleprison.scoreboard.use`, `appleprison.admin.update` and `appleprison.admin.config` are checked in the code but not declared in `plugin.yml`. Undeclared permissions are op-only by default, so give `appleprison.scoreboard.use` to your player group if players should toggle their scoreboard.
+
+---
+
+| [← Previous: Commands](Commands) | Page 5 of 120 · General | [Next: Placeholders →](Placeholders) |
+|:---|:---:|---:|

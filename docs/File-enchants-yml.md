@@ -1,3 +1,6 @@
+| [← Previous: discord.yml](File-discord-yml.md) | Page 86 of 120 · Default files | [Next: events.yml →](File-events-yml.md) |
+|:---|:---:|---:|
+
 # Global enchant settings. Each enchant has its own file in enchants/.
     # Built-in types: vanilla, potion, fly, fortune, xp-boost, proc-booster, autosell, currency-finder, command, booster,
     # gang-value, explosive, layer, laser, drill, nuke, cluster-bomb, black-hole, meteor, lightning, tornado, lucky-block
@@ -80,3 +83,8 @@
         - "<error>Left <muted>-1 <dark_gray>({refund-1}<dark_gray>)"
         - "<error>Right <muted>-10 <dark_gray>({refund-10}<dark_gray>)"
         - "<error>Shift <muted>remove all <dark_gray>({refund-all}<dark_gray>)"
+
+---
+
+| [← Previous: discord.yml](File-discord-yml.md) | Page 86 of 120 · Default files | [Next: events.yml →](File-events-yml.md) |
+|:---|:---:|---:|

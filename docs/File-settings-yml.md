@@ -1,3 +1,6 @@
+| [← Previous: scoreboard.yml](File-scoreboard-yml.md) | Page 112 of 120 · Default files | [Next: shop.yml →](File-shop-yml.md) |
+|:---|:---:|---:|
+
 # ==============================================================================
     # ApplePrison - Player Settings Configuration (/settings)
     # ==============================================================================
@@ -148,3 +151,8 @@
         flag: "auto-prestige"
         inverted: false
         icon: NETHER_STAR
+
+---
+
+| [← Previous: scoreboard.yml](File-scoreboard-yml.md) | Page 112 of 120 · Default files | [Next: shop.yml →](File-shop-yml.md) |
+|:---|:---:|---:|

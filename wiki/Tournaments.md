@@ -1,3 +1,6 @@
+| [← Previous: Vouchers](Vouchers) | Page 47 of 120 · Modules | [Next: Powerup orbs →](Powerup-orbs) |
+|:---|:---:|---:|
+
 Scheduled server-wide mining competitions with custom YML-defined tournaments, interval or real-world timezone (e.g. EST) scheduling, live standings, and top-N rewards.
 
 Module id `tournaments` in `config.yml` · config `tournaments.yml`
@@ -80,3 +83,8 @@ Keys from the default `tournaments.yml`, with the comment written above each key
 | `tournaments.highest-combo.duration`             | `"15m"`                                                      |                                                                                                                                     |
 | `tournaments.highest-combo.rewards`              | `(section)`                                                  |                                                                                                                                     |
 | `tournaments.highest-combo.participation-reward` | `(section)`                                                  |                                                                                                                                     |
+
+---
+
+| [← Previous: Vouchers](Vouchers) | Page 47 of 120 · Modules | [Next: Powerup orbs →](Powerup-orbs) |
+|:---|:---:|---:|

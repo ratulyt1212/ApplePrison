@@ -1,3 +1,6 @@
+| [← Previous: settings.yml](File-settings-yml.md) | Page 113 of 120 · Default files | [Next: skins.yml →](File-skins-yml.md) |
+|:---|:---:|---:|
+
 # ==============================================================================
     # ApplePrison - Shop Configuration (/shop)
     # Every category, item, price, currency, and permission is 100% configurable.
@@ -347,3 +350,8 @@
               name: "&#D280FFMinion Enchanted Apple"
               lore:
                 - "&7Feeds a minion for &#FFD0008h&7."
+
+---
+
+| [← Previous: settings.yml](File-settings-yml.md) | Page 113 of 120 · Default files | [Next: skins.yml →](File-skins-yml.md) |
+|:---|:---:|---:|

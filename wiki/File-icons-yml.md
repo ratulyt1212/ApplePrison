@@ -1,3 +1,6 @@
+| [← Previous: messages.yml](File-messages-yml) | Page 69 of 120 · Default files | [Next: items.yml →](File-items-yml) |
+|:---|:---:|---:|
+
 # The look of every built-in menu button. Keys are the button ids from messages.yml (ui.<key>).
     # material: vanilla item (Bedrock/Geyser maps the texture on material + custom-model-data)
     # model: resource pack item model (Java 1.21.4+)   custom-model-data: Geyser mapping number
@@ -85,3 +88,8 @@
       anticheat.info: {material: IRON_SWORD, model: "appleprison:ui_anticheat_info", custom-model-data: 9579}
       mine.info: {material: DIAMOND_PICKAXE, model: "appleprison:ui_mine_info", custom-model-data: 9580}
       progression.info: {material: EMERALD, model: "appleprison:ui_progression_info", custom-model-data: 9581}
+
+---
+
+| [← Previous: messages.yml](File-messages-yml) | Page 69 of 120 · Default files | [Next: items.yml →](File-items-yml) |
+|:---|:---:|---:|

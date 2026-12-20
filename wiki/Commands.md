@@ -1,3 +1,6 @@
+| [← Previous: Main config (config.yml)](Main-config-config-yml) | Page 4 of 120 · General | [Next: Permissions →](Permissions) |
+|:---|:---:|---:|
+
 Every command and sub-command, read from the code, with the permission it checks.
 
 Commands are not in `plugin.yml`. They are registered at runtime from `commands.yml`, where every command has a key. Rename a command, change its aliases, add a permission or switch it off:
@@ -961,3 +964,8 @@ Run `/ap reload` after a change. Players may need to rejoin for tab completion. 
 
 
 A permission of `-` means the command checks none itself. Some still check inside, for example the pay and withdraw sub-commands check `appleprison.currency.<id>.pay` and `.withdraw`.
+
+---
+
+| [← Previous: Main config (config.yml)](Main-config-config-yml) | Page 4 of 120 · General | [Next: Permissions →](Permissions) |
+|:---|:---:|---:|

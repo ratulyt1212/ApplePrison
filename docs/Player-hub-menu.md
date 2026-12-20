@@ -1,3 +1,6 @@
+| [← Previous: Ascension](Ascension.md) | Page 52 of 120 · Modules | [Next: Studio (in-game editor) →](Studio-in-game-editor.md) |
+|:---|:---:|---:|
+
 Customizable Player Hub (/menu, /hub, /prison) supporting Native 1.21.6+ Dialogs, Chest GUIs, Bedrock Forms, and in-game client UI/language customization.
 
 Module id `menu` in `config.yml` · config `menu.yml`
@@ -51,3 +54,8 @@ Keys from the default `menu.yml`, with the comment written above each key. See [
 | `entries.progression.command`        | `"progression"`              |                                                                                                                                                                                                         |
 | `entries.progression.require-module` | `"progression"`              |                                                                                                                                                                                                         |
 | `entries.…`                          | `(section)`                  | 18 more entries in the same shape: ascension, private-mine, milestones, trade-arena, battlepass, daily, quests, jobs, pets, robots, shop, vaults, gangs, tournaments, orbs, events, leaderboards, stats |
+
+---
+
+| [← Previous: Ascension](Ascension.md) | Page 52 of 120 · Modules | [Next: Studio (in-game editor) →](Studio-in-game-editor.md) |
+|:---|:---:|---:|

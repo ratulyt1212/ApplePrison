@@ -91,5 +91,8 @@
 ### Default files
 - [Default files](Default-files)
 
+| ← Start of the wiki | Page 1 of 120 · General | [Next: Installation and setup →](Installation-and-setup) |
+|:---|:---:|---:|
+
 ---
 This wiki was written from the ApplePrison 1.1.0 source code and default config files.

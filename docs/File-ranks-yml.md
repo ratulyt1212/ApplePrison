@@ -1,3 +1,6 @@
+| [← Previous: raffle.yml](File-raffle-yml.md) | Page 108 of 120 · Default files | [Next: rebirths.yml →](File-rebirths-yml.md) |
+|:---|:---:|---:|
+
 # Ranks in order. The first rank is where new players start. cost uses settings.currency unless a rank sets its own.
     settings:
       currency: money
@@ -123,3 +126,8 @@
         display: "<dark_gray>[<brand>Z<dark_gray>]"
         cost: 92448691
         commands: []
+
+---
+
+| [← Previous: raffle.yml](File-raffle-yml.md) | Page 108 of 120 · Default files | [Next: rebirths.yml →](File-rebirths-yml.md) |
+|:---|:---:|---:|

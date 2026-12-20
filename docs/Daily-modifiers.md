@@ -1,3 +1,6 @@
+| [← Previous: Collections](Collections.md) | Page 41 of 120 · Modules | [Next: Blacklight nights →](Blacklight-nights.md) |
+|:---|:---:|---:|
+
 Daily Mine Modifiers: once per real day a few weighted modifiers are drawn from a pool (sell price changes, multipliers, extra currency per block) and announced. The pick is kept in the key/value store so a restart keeps the same modifiers until the next reset.
 
 Module id `daily-modifiers` in `config.yml` · config `modifiers.yml`
@@ -61,3 +64,8 @@ Keys from the default `modifiers.yml`, with the comment written above each key. 
 | `pool.copper-craze.materials`    | `[COPPER_ORE, DEEPSLATE_COPPER_ORE, RAW_COPPER, COPPER_BLOCK]` |                                                                                                                                                                                                                                                                 |
 | `pool.copper-craze.multiplier`   | `3.0`                                                          |                                                                                                                                                                                                                                                                 |
 | `pool.…`                         | `(section)`                                                    | 9 more entries in the same shape: stone-slump, golden-hour, home-turf, token-storm, gem-glimmer, lucky-picks, scholar-day, pet-party, block-frenzy                                                                                                              |
+
+---
+
+| [← Previous: Collections](Collections.md) | Page 41 of 120 · Modules | [Next: Blacklight nights →](Blacklight-nights.md) |
+|:---|:---:|---:|

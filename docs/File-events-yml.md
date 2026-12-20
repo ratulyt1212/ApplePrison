@@ -1,3 +1,6 @@
+| [← Previous: enchants.yml](File-enchants-yml.md) | Page 87 of 120 · Default files | [Next: gangs.yml →](File-gangs-yml.md) |
+|:---|:---:|---:|
+
 # ==============================================================================
     # ApplePrison - Server-Wide & Unique Packet-Based Events (/events)
     # ==============================================================================
@@ -179,3 +182,8 @@
           sound: "block.beacon.activate 1.0 1.2"
         end:
           broadcast: "<prefix>{event} <muted>powered down after <white>{waves} <muted>Fever Waves!"
+
+---
+
+| [← Previous: enchants.yml](File-enchants-yml.md) | Page 87 of 120 · Default files | [Next: gangs.yml →](File-gangs-yml.md) |
+|:---|:---:|---:|

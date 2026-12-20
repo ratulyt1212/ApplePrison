@@ -1,3 +1,6 @@
+| [← Previous: sockets.yml](File-sockets-yml) | Page 116 of 120 · Default files | [Next: trade.yml →](File-trade-yml) |
+|:---|:---:|---:|
+
 # ═══════════════════════════════════════════════════════════════════════════
     # ApplePrison — Mining Tournaments Configuration
     # ═══════════════════════════════════════════════════════════════════════════
@@ -151,3 +154,8 @@
           min-score: 2
           currencies:
             tokens: 10000
+
+---
+
+| [← Previous: sockets.yml](File-sockets-yml) | Page 116 of 120 · Default files | [Next: trade.yml →](File-trade-yml) |
+|:---|:---:|---:|

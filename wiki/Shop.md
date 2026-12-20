@@ -1,3 +1,6 @@
+| [← Previous: Jobs](Jobs) | Page 27 of 120 · Modules | [Next: Pets →](Pets) |
+|:---|:---:|---:|
+
 A configurable shop: categories of items bought with any currency. An entry either hands out an item, runs commands, or both. Payment is taken before anything is given.
 
 Module id `shop` in `config.yml` · config `shop.yml`
@@ -64,3 +67,8 @@ Keys from the default `shop.yml`, with the comment written above each key. See [
 | `categories.minions.rows`      | `4`                               |                                                                                                                      |
 | `categories.minions.icon`      | `(section)`                       |                                                                                                                      |
 | `categories.minions.items`     | `(section)`                       |                                                                                                                      |
+
+---
+
+| [← Previous: Jobs](Jobs) | Page 27 of 120 · Modules | [Next: Pets →](Pets) |
+|:---|:---:|---:|

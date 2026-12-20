@@ -1,3 +1,6 @@
+| [← Previous: Tournaments](Tournaments) | Page 48 of 120 · Modules | [Next: Milestones →](Milestones) |
+|:---|:---:|---:|
+
 Glowing floating powerup orbs inside mines with smooth bobbing/spinning, zero-hitbox raycast claiming (never blocks pickaxe mining), and an opening burst animation.
 
 Module id `orbs` in `config.yml` · config `orbs.yml`
@@ -126,3 +129,8 @@ Keys from the default `orbs.yml`, with the comment written above each key. See [
 | `types.jackpot-orb.currency`            | `tokens`                                                |                                                                   |
 | `types.jackpot-orb.amount`              | `50000`                                                 |                                                                   |
 | `types.jackpot-orb.weight`              | `5`                                                     |                                                                   |
+
+---
+
+| [← Previous: Tournaments](Tournaments) | Page 48 of 120 · Modules | [Next: Milestones →](Milestones) |
+|:---|:---:|---:|

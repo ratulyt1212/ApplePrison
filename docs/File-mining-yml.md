@@ -1,3 +1,6 @@
+| [← Previous: mines.yml](File-mines-yml.md) | Page 96 of 120 · Default files | [Next: modifiers.yml →](File-modifiers-yml.md) |
+|:---|:---:|---:|
+
 # Mining, selling, autosell and backpack.
     # Only allow mining in mines with a prison pickaxe.
     require-prison-pickaxe: false
@@ -94,3 +97,8 @@
 
     nuke:
       max-blocks: 2000000
+
+---
+
+| [← Previous: mines.yml](File-mines-yml.md) | Page 96 of 120 · Default files | [Next: modifiers.yml →](File-modifiers-yml.md) |
+|:---|:---:|---:|

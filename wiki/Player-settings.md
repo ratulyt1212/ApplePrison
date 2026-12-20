@@ -1,3 +1,6 @@
+| [← Previous: Web dashboard](Web-dashboard) | Page 44 of 120 · Modules | [Next: Leaderboards →](Leaderboards) |
+|:---|:---:|---:|
+
 Player preferences & toggles (/settings, /setting, /prefs, /preferences).
 
 Module id `settings` in `config.yml` · config `settings.yml`
@@ -52,3 +55,8 @@ Keys from the default `settings.yml`, with the comment written above each key. S
 | `settings.titles.inverted`             | `true`                                                  |                                                                                                                                                                                                                                                                 |
 | `settings.titles.icon`                 | `NAME_TAG`                                              |                                                                                                                                                                                                                                                                 |
 | `settings.…`                           | `(section)`                                             | 17 more entries in the same shape: sounds, enchant-msgs, enchant-fx, pet, cf-broadcasts, dialogs, fair-details, hide-maxed-enchants, popups, virtual-breaking, milestone-bar, momentum-hud, pet-particles, trade-requests, autosell, auto-rankup, auto-prestige |
+
+---
+
+| [← Previous: Web dashboard](Web-dashboard) | Page 44 of 120 · Modules | [Next: Leaderboards →](Leaderboards) |
+|:---|:---:|---:|

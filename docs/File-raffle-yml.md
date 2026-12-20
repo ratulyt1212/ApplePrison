@@ -1,3 +1,6 @@
+| [← Previous: quests.yml](File-quests-yml.md) | Page 107 of 120 · Default files | [Next: ranks.yml →](File-ranks-yml.md) |
+|:---|:---:|---:|
+
 # Timed raffle. The winner gets winner-share-percent of the pool; the rest leaves the economy.
     auto-start: true
     currency: tokens
@@ -12,3 +15,8 @@
       count-alts-by-ip: true
     menu:
       title: "<dark_gray>Raffle"
+
+---
+
+| [← Previous: quests.yml](File-quests-yml.md) | Page 107 of 120 · Default files | [Next: ranks.yml →](File-ranks-yml.md) |
+|:---|:---:|---:|

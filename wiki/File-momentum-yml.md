@@ -1,3 +1,6 @@
+| [← Previous: modifiers.yml](File-modifiers-yml) | Page 98 of 120 · Default files | [Next: multipliers.yml →](File-multipliers-yml) |
+|:---|:---:|---:|
+
 # Mining momentum: keep mining to climb tiers, stop and it decays.
     gain-per-block: 1
     scale-by-blocks: false
@@ -55,3 +58,8 @@
           overlay: "NOTCHED_20"
           title: "&#FF8A00ᴍᴏᴍᴇɴᴛᴜᴍ &8• &#FF4B4BInferno &8(&#FFD000{value}&7/&f{max}&8) &8• &#80FF00{bonuses}"
         sound: "entity.player.levelup 0.9 1.4"
+
+---
+
+| [← Previous: modifiers.yml](File-modifiers-yml) | Page 98 of 120 · Default files | [Next: multipliers.yml →](File-multipliers-yml) |
+|:---|:---:|---:|

@@ -1,3 +1,6 @@
+| [← Previous: Permissions](Permissions) | Page 6 of 120 · General | [Next: Messages and languages →](Messages-and-languages) |
+|:---|:---:|---:|
+
 With PlaceholderAPI they are %appleprison\_\<name\>%. Inside ApplePrison text they work even without PlaceholderAPI.
 
 Everything except the General group needs an online player.
@@ -222,3 +225,8 @@ Everything except the General group needs an online player.
 
 
 Text for empty values (no gang, empty top slot) is set in `config.yml` under `placeholders:`.
+
+---
+
+| [← Previous: Permissions](Permissions) | Page 6 of 120 · General | [Next: Messages and languages →](Messages-and-languages) |
+|:---|:---:|---:|

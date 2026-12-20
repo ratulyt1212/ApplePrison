@@ -1,3 +1,6 @@
+| [← Previous: Mine bosses](Mine-bosses) | Page 39 of 120 · Modules | [Next: Collections →](Collections) |
+|:---|:---:|---:|
+
 Mine Mutations: now and then one block type in a mine mutates for a few minutes. While it lasts, mining that block there can roll rare drops, pays extra currency, sells for more and can boost multipliers. Players inside see particles on exposed mutated blocks and a countdown boss bar.
 
 Module id `mine-mutations` in `config.yml` · config `mutations.yml`
@@ -95,3 +98,8 @@ Keys from the default `mutations.yml`, with the comment written above each key. 
 | `types.void.currency-per-block`        | `(section)`                                     |                                                                                                                                                                                                                                       |
 | `types.void.multipliers`               | `(section)`                                     |                                                                                                                                                                                                                                       |
 | `types.void.drops`                     | `(section)`                                     |                                                                                                                                                                                                                                       |
+
+---
+
+| [← Previous: Mine bosses](Mine-bosses) | Page 39 of 120 · Modules | [Next: Collections →](Collections) |
+|:---|:---:|---:|

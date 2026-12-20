@@ -1,3 +1,6 @@
+| [← Previous: Mining, selling and backpack](Mining-selling-and-backpack) | Page 17 of 120 · Modules | [Next: Autominer →](Autominer) |
+|:---|:---:|---:|
+
 Unified Prison AntiCheat + Staff Moderation module. Tailored for ApplePrison (custom enchant-safe, Folia-safe, Paper + Geyser/Bedrock compatible).
 
 Module id `anticheat` in `config.yml` · config `anticheat.yml`
@@ -109,3 +112,8 @@ Keys from the default `anticheat.yml`, with the comment written above each key. 
 | `staff.chat-format`                     | `"&#4ECDC4&lSTAFF &8┃ &f{player}&7: &f{message}"`            |              |
 | `staff.report-format`                   | `"&#FFD700&lREPORT &8┃ &f{reporter} &7reported &#FF6B6B{ta…` |              |
 | `staff.freeze-quit-commands`            | `(section)`                                                  |              |
+
+---
+
+| [← Previous: Mining, selling and backpack](Mining-selling-and-backpack) | Page 17 of 120 · Modules | [Next: Autominer →](Autominer) |
+|:---|:---:|---:|

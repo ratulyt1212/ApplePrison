@@ -1,3 +1,6 @@
+| [← Previous: Armor](Armor) | Page 24 of 120 · Modules | [Next: Quests →](Quests) |
+|:---|:---:|---:|
+
 Full Private Mines module, working on Paper, Folia and Bedrock: procedural void-world plots, size & tier upgrades, single-block override, tax + entry fees + claim, custom name & MOTD, configurable reset %, whitelist/bans/kick, per-player packet WorldBorder, Top Mines leaderboard, and Native Dialog + Chest GUI menus.
 
 Module id `private-mines` in `config.yml` · config `privatemines.yml`
@@ -178,3 +181,8 @@ Keys from the default `privatemines.yml`, with the comment written above each ke
 | `selectable-blocks`                 | `(section)`                    |                                                                                                                                                                                                                                                                        |
 | `size-upgrades`                     | `(section)`                    | Mine width per size level (odd numbers look best). The first entry is the starting size. Each entry may also set currency (default upgrade-currency), permission (needed to buy it) and commands (run on buy): - {size: 101, cost: 500, currency: gems, permissio…     |
 | `block-tiers`                       | `(section)`                    | Block palettes per tier. The first entry is the starting tier. Entries take currency, permission and commands too.                                                                                                                                                     |
+
+---
+
+| [← Previous: Armor](Armor) | Page 24 of 120 · Modules | [Next: Quests →](Quests) |
+|:---|:---:|---:|

@@ -1,3 +1,6 @@
+| [← Previous: Installation and setup](Installation-and-setup) | Page 3 of 120 · General | [Next: Commands →](Commands) |
+|:---|:---:|---:|
+
 The main file: license, language, colour theme, storage, modules, menus, resource pack, updates and metrics.
 
 ## Formulas
@@ -195,3 +198,8 @@ Keys from the default `config.yml`, with the comment written above each key. See
 | `placeholders`                       | `(section)`                                                  |                                                                                                                                                                                                                                                                                     |
 | `placeholders.no-gang`               | `""`                                                         |                                                                                                                                                                                                                                                                                     |
 | `placeholders.empty-top`             | `"-"`                                                        |                                                                                                                                                                                                                                                                                     |
+
+---
+
+| [← Previous: Installation and setup](Installation-and-setup) | Page 3 of 120 · General | [Next: Commands →](Commands) |
+|:---|:---:|---:|

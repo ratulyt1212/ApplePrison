@@ -1,3 +1,6 @@
+| [← Previous: leaderboards.yml](File-leaderboards-yml.md) | Page 92 of 120 · Default files | [Next: milestones.yml →](File-milestones-yml.md) |
+|:---|:---:|---:|
+
 # ==============================================================================
     # ApplePrison — Customizable Player Hub (/menu, /hub, /prison)
     # ==============================================================================
@@ -270,3 +273,8 @@
           - ""
           - "&#80FF00➟ Click to open"
         command: "stats"
+
+---
+
+| [← Previous: leaderboards.yml](File-leaderboards-yml.md) | Page 92 of 120 · Default files | [Next: milestones.yml →](File-milestones-yml.md) |
+|:---|:---:|---:|

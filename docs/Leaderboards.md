@@ -1,3 +1,6 @@
+| [← Previous: Player settings](Player-settings.md) | Page 45 of 120 · Modules | [Next: Vouchers →](Vouchers.md) |
+|:---|:---:|---:|
+
 Cached leaderboards, refreshed asynchronously on an interval. Reading a leaderboard (placeholders, /top, the top menu, holograms) never touches the database.
 
 Module id `leaderboards` in `config.yml` · config `leaderboards.yml`
@@ -64,3 +67,8 @@ Keys from the default `leaderboards.yml`, with the comment written above each ke
 | `boards.currency_gems.enabled`   | `true`                                           |                                                                                                                                                                                                                          |
 | `boards.currency_gems.display`   | `"Gems"`                                         |                                                                                                                                                                                                                          |
 | `boards.currency_gems.icon`      | `DIAMOND`                                        |                                                                                                                                                                                                                          |
+
+---
+
+| [← Previous: Player settings](Player-settings.md) | Page 45 of 120 · Modules | [Next: Vouchers →](Vouchers.md) |
+|:---|:---:|---:|

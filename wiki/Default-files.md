@@ -1,3 +1,6 @@
+| [← Previous: API examples](API-examples) | Page 65 of 120 · Default files | [Next: config.yml →](File-config-yml) |
+|:---|:---:|---:|
+
 The config files exactly as ApplePrison 1.1.0 ships them.
 
 
@@ -57,3 +60,8 @@ The config files exactly as ApplePrison 1.1.0 ships them.
 - [`vaults.yml`](File-vaults-yml)
 - [`vouchers.yml`](File-vouchers-yml)
 - [`mines/example.yml`](File-mines-example-yml)
+
+---
+
+| [← Previous: API examples](API-examples) | Page 65 of 120 · Default files | [Next: config.yml →](File-config-yml) |
+|:---|:---:|---:|

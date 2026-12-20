@@ -1,3 +1,6 @@
+| [← Previous: pickaxe.yml](File-pickaxe-yml) | Page 104 of 120 · Default files | [Next: privatemines.yml →](File-privatemines-yml) |
+|:---|:---:|---:|
+
 # Infinite, formula based prestiges.
     enabled: true
     max-prestige: 100000
@@ -34,3 +37,8 @@
       # Commands at an exact prestige.
       at:
         100: ["[broadcast]<gold><bold>{player}</bold> reached prestige 100!"]
+
+---
+
+| [← Previous: pickaxe.yml](File-pickaxe-yml) | Page 104 of 120 · Default files | [Next: privatemines.yml →](File-privatemines-yml) |
+|:---|:---:|---:|

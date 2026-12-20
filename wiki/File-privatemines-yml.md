@@ -1,3 +1,6 @@
+| [← Previous: prestiges.yml](File-prestiges-yml) | Page 105 of 120 · Default files | [Next: quests.yml →](File-quests-yml) |
+|:---|:---:|---:|
+
 # Private mines are generated in their own void world. No schematics needed.
     #
     # Map maker: build any map, select it with /pm admin wand, save it with /pm admin create <name>, then set the
@@ -138,3 +141,8 @@
       - {name: "Diamond", cost: 15000000, palette: {DEEPSLATE: 40, DIAMOND_ORE: 40, GOLD_ORE: 20}}
       - {name: "Emerald", cost: 75000000, palette: {DEEPSLATE: 30, EMERALD_ORE: 50, DIAMOND_ORE: 20}}
       - {name: "Treasure", cost: 300000000, palette: {EMERALD_BLOCK: 30, DIAMOND_BLOCK: 40, GOLD_BLOCK: 30}}
+
+---
+
+| [← Previous: prestiges.yml](File-prestiges-yml) | Page 105 of 120 · Default files | [Next: quests.yml →](File-quests-yml) |
+|:---|:---:|---:|

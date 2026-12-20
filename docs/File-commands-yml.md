@@ -1,3 +1,6 @@
+| [← Previous: config.yml](File-config-yml.md) | Page 67 of 120 · Default files | [Next: messages.yml →](File-messages-yml.md) |
+|:---|:---:|---:|
+
 # Rename any command, change its aliases, add a permission or switch it off.
     # Changes apply after /ap reload (players may need to rejoin for tab-completion).
     #   <key>:
@@ -98,3 +101,8 @@
     inspect: {name: inspect, aliases: [invsee]}
     staffchat: {name: sc, aliases: [staffchat]}
     report: {name: report, aliases: []}
+
+---
+
+| [← Previous: config.yml](File-config-yml.md) | Page 67 of 120 · Default files | [Next: messages.yml →](File-messages-yml.md) |
+|:---|:---:|---:|

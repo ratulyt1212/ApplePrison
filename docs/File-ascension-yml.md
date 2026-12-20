@@ -1,3 +1,6 @@
+| [← Previous: armor.yml](File-armor-yml.md) | Page 73 of 120 · Default files | [Next: autominer.yml →](File-autominer-yml.md) |
+|:---|:---:|---:|
+
 # ==============================================================================
     # ApplePrison — Rebirth Ascension Perks & Artifacts (/ascension)
     # ==============================================================================
@@ -103,3 +106,8 @@
         min-rebirth: 3
         currency: gems
         base-cost: 10000
+
+---
+
+| [← Previous: armor.yml](File-armor-yml.md) | Page 73 of 120 · Default files | [Next: autominer.yml →](File-autominer-yml.md) |
+|:---|:---:|---:|

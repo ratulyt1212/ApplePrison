@@ -1,3 +1,6 @@
+| [← Previous: blackmarket.yml](File-blackmarket-yml.md) | Page 78 of 120 · Default files | [Next: bosses.yml →](File-bosses-yml.md) |
+|:---|:---:|---:|
+
 # ==============================================================================
     #  ApplePrison  |  Throwable Mine Bombs (100% Editable)
     #  Give with /bomb give <player> <type> [amount] or buy via /bombs
@@ -80,3 +83,8 @@
             - ""
             - "<yellow>Right-click to throw"
           glow: true
+
+---
+
+| [← Previous: blackmarket.yml](File-blackmarket-yml.md) | Page 78 of 120 · Default files | [Next: bosses.yml →](File-bosses-yml.md) |
+|:---|:---:|---:|

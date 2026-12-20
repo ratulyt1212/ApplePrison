@@ -1,3 +1,6 @@
+| [← Previous: ascension.yml](File-ascension-yml.md) | Page 74 of 120 · Default files | [Next: battlepass.yml →](File-battlepass-yml.md) |
+|:---|:---:|---:|
+
 # AFK autominer. Players with autominer time mine virtually every interval.
     # Create a region: /mine wand, select the area, /autominer setregion <name>. Set a warp: /autominer setteleport
     interval-seconds: 10
@@ -55,3 +58,8 @@
       lore: ["<gray>Adds <white>{time}</white> of autominer time", "", "<yellow>Right-click to redeem"]
       glow: true
     regions: {}
+
+---
+
+| [← Previous: ascension.yml](File-ascension-yml.md) | Page 74 of 120 · Default files | [Next: battlepass.yml →](File-battlepass-yml.md) |
+|:---|:---:|---:|

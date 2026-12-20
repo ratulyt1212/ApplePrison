@@ -1,3 +1,6 @@
+| [← Previous: Leaderboards](Leaderboards.md) | Page 46 of 120 · Modules | [Next: Tournaments →](Tournaments.md) |
+|:---|:---:|---:|
+
 Configurable custom voucher system backed by vouchers.yml and gg.appleprison.core.item.Vouchers UUID anti-dupe database tracking.
 
 Module id `vouchers` in `config.yml` · config `vouchers.yml`
@@ -103,3 +106,8 @@ Keys from the default `vouchers.yml`, with the comment written above each key. S
 | `vouchers.example_rank.message`             | `"<prefix>&#80FF00Redeemed &f{name}&#80FF00!"`                 |              |
 | `vouchers.example_rank.broadcast`           | `"<prefix>&f{player} &#80FF00redeemed {name}&#80FF00!"`        |              |
 | `vouchers.example_rank.actions`             | `(section)`                                                    |              |
+
+---
+
+| [← Previous: Leaderboards](Leaderboards.md) | Page 46 of 120 · Modules | [Next: Tournaments →](Tournaments.md) |
+|:---|:---:|---:|

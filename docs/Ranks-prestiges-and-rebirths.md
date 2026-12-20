@@ -1,3 +1,6 @@
+| [← Previous: Public mines](Public-mines.md) | Page 13 of 120 · Modules | [Next: Pickaxe and skins →](Pickaxe-and-skins.md) |
+|:---|:---:|---:|
+
 Ranks (A-Z by default), infinite formula-based prestiges and requirement-based rebirths.
 
 Module id `progression` in `config.yml` · config `ranks.yml`, `prestiges.yml`, `rebirths.yml`
@@ -157,3 +160,8 @@ Keys from the default `rebirths.yml`, with the comment written above each key. S
 | `rebirths.5.cost`         | `{tokens: 500000000, gems: 50000}`                         |                                                                                     |
 | `rebirths.5.reset`        | `{rank: true, prestige: true, currencies: [money]}`        |                                                                                     |
 | `rebirths.5.commands`     | `["[broadcast]<gold>{player} reached the final rebirth!"]` |                                                                                     |
+
+---
+
+| [← Previous: Public mines](Public-mines.md) | Page 13 of 120 · Modules | [Next: Pickaxe and skins →](Pickaxe-and-skins.md) |
+|:---|:---:|---:|

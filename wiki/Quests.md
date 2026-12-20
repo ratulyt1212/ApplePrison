@@ -1,3 +1,6 @@
+| [← Previous: Private mines](Private-mines) | Page 25 of 120 · Modules | [Next: Jobs →](Jobs) |
+|:---|:---:|---:|
+
 Quests: daily, weekly, monthly and one-time goals with levels (each level a bigger goal and its own rewards) and chains (a quest unlocks when another is done). Objective types are the built-in ones below plus any type an addon fires through PrisonActivityEvent. Progress keys carry the period, so periodic quests reset by themselves. Quests come from quests.yml and every file in quests/.
 
 Module id `quests` in `config.yml` · config `quests.yml`
@@ -61,3 +64,8 @@ Keys from the default `quests.yml`, with the comment written above each key. See
 | `quests.token-hunter.period`        | `WEEKLY`                                                     |                                                                                                                                                                                                                                                                    |
 | `quests.token-hunter.rewards`       | `["gems give {player} 500", "multiplier booster {player} t…` |                                                                                                                                                                                                                                                                    |
 | `quests.…`                          | `(section)`                                                  | 26 more entries in the same shape: climber, explosive-expert, first-prestige, master-miner, seller, demolisher, boss-hunter, engineer, dedicated, daily_blocks, daily_enchants, daily_bombs, daily_sell, daily_playtime, daily_boss, weekly_blocks, weekly_enchan… |
+
+---
+
+| [← Previous: Private mines](Private-mines) | Page 25 of 120 · Modules | [Next: Jobs →](Jobs) |
+|:---|:---:|---:|

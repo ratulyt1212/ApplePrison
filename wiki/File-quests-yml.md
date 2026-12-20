@@ -1,3 +1,6 @@
+| [← Previous: privatemines.yml](File-privatemines-yml) | Page 106 of 120 · Default files | [Next: raffle.yml →](File-raffle-yml) |
+|:---|:---:|---:|
+
 # Quests (more files with a "quests:" section can go in plugins/ApplePrison/quests/).
     # type: MINE_BLOCKS, MINE_BLOCK (filter = block), EARN (filter = currency), SELL (filter = currency), RANKUP, PRESTIGE,
     #   REBIRTH, ENCHANT_PROCS (filter = enchant id), USE_BOMB (filter = bomb id), KILL_BOSS (filter = boss id),
@@ -263,3 +266,8 @@
         amount: 50
         period: MONTHLY
         rewards: ["[give] tokens 2500000", "[give] gems 2500"]
+
+---
+
+| [← Previous: privatemines.yml](File-privatemines-yml) | Page 106 of 120 · Default files | [Next: raffle.yml →](File-raffle-yml) |
+|:---|:---:|---:|

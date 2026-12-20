@@ -1,3 +1,6 @@
+| [← Previous: Customization guides](Customization-guides) | Page 58 of 120 · Guides | [Next: Troubleshooting and FAQ →](Troubleshooting-and-FAQ) |
+|:---|:---:|---:|
+
 How versions, the update checker and automatic config migrations work.
 
 ## Version commands
@@ -55,3 +58,8 @@ Admins get a notice on join (`notify-on-join`) and after the plugin was updated 
 
     ### Added
     - First release.
+
+---
+
+| [← Previous: Customization guides](Customization-guides) | Page 58 of 120 · Guides | [Next: Troubleshooting and FAQ →](Troubleshooting-and-FAQ) |
+|:---|:---:|---:|

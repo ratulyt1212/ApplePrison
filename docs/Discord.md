@@ -1,3 +1,6 @@
+| [← Previous: Scoreboard](Scoreboard.md) | Page 55 of 120 · Modules | [Next: Enchants →](Enchants.md) |
+|:---|:---:|---:|
+
 Full Discord webhook & auto-updating leaderboard integration. All messages, emojis, fields, footers, channels, and leaderboards are editable in discord.yml.
 
 Module id `discord` in `config.yml` · config `discord.yml`
@@ -79,3 +82,8 @@ Keys from the default `discord.yml`, with the comment written above each key. Se
 | `messages.player-join.color`        | `"#2DD4BF"`                                                  |                                                                                                                                                                                         |
 | `messages.player-join.fields`       | `(section)`                                                  |                                                                                                                                                                                         |
 | `messages.…`                        | `(section)`                                                  | 12 more entries in the same shape: player-quit, rankup, prestige, rebirth, pickaxe-levelup, gang-create, gang-disband, boost-event, mine-reset, season-reset, anticheat-macro, announce |
+
+---
+
+| [← Previous: Scoreboard](Scoreboard.md) | Page 55 of 120 · Modules | [Next: Enchants →](Enchants.md) |
+|:---|:---:|---:|

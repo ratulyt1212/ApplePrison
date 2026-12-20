@@ -1,3 +1,6 @@
+| [← Previous: ApplePrison wiki](README.md) | Page 2 of 120 · General | [Next: Main config (config.yml) →](Main-config-config-yml.md) |
+|:---|:---:|---:|
+
 What you need, how to install ApplePrison and what to set up on the first start.
 
 ## Requirements
@@ -104,3 +107,8 @@ Private mines live in a void world named `appleprison_pmines`, made by the plugi
     ./gradlew build          # builds both jars
     # build/libs/ApplePrison-1.1.0.jar               (ProGuard, for release)
     # build/libs/ApplePrison-1.1.0-unobfuscated.jar  (shadow jar)
+
+---
+
+| [← Previous: ApplePrison wiki](README.md) | Page 2 of 120 · General | [Next: Main config (config.yml) →](Main-config-config-yml.md) |
+|:---|:---:|---:|

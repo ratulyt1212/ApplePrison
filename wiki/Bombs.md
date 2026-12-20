@@ -1,3 +1,6 @@
+| [← Previous: Autominer](Autominer) | Page 19 of 120 · Modules | [Next: Gangs →](Gangs) |
+|:---|:---:|---:|
+
 Prison Bombs: packet-like non-persistent projectiles + TextDisplay countdowns, enchant/fortune/autosell integration, and Shop GUI/Dialog.
 
 Module id `bombs` in `config.yml` · config `bombs.yml`
@@ -66,3 +69,8 @@ Keys from the default `bombs.yml`, with the comment written above each key. See 
 | `bombs.apple.particle`               | `CRIT`                   |              |
 | `bombs.apple.shop`                   | `(section)`              |              |
 | `bombs.apple.item`                   | `(section)`              |              |
+
+---
+
+| [← Previous: Autominer](Autominer) | Page 19 of 120 · Modules | [Next: Gangs →](Gangs) |
+|:---|:---:|---:|

@@ -1,3 +1,6 @@
+| [← Previous: collections.yml](File-collections-yml.md) | Page 82 of 120 · Default files | [Next: daily.yml →](File-daily-yml.md) |
+|:---|:---:|---:|
+
 # Currencies. Add as many as you like; each gets its own command (bal, pay, withdraw, give/take/set, top).
     # format placeholders: {amount} (compact or commas, see number-style), {commas}, {symbol}
     # The currency with "vault: true" (keep its id "money") is the Vault economy.
@@ -91,3 +94,8 @@
           min-amount: 1
           tax-percent: 0
           icon: GOLD_INGOT
+
+---
+
+| [← Previous: collections.yml](File-collections-yml.md) | Page 82 of 120 · Default files | [Next: daily.yml →](File-daily-yml.md) |
+|:---|:---:|---:|

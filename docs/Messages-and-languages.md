@@ -1,3 +1,6 @@
+| [← Previous: Placeholders](Placeholders.md) | Page 7 of 120 · General | [Next: Menus, dialogs and Bedrock forms →](Menus-dialogs-and-Bedrock-forms.md) |
+|:---|:---:|---:|
+
 Every message is in messages.yml and the lang/ folder.
 
 - `messages.yml` holds the default English messages and the prefix (`prefix:`). In 1.1.0 every message that was written in code moved there.
@@ -44,3 +47,8 @@ Every message is in messages.yml and the lang/ folder.
       dialog-submit: "&#80FF00Done"
       sign-hint: "^^^^^^^^^^^^^^^"
       input-title: "&#FF8A00ɪɴᴘᴜᴛ"
+
+---
+
+| [← Previous: Placeholders](Placeholders.md) | Page 7 of 120 · General | [Next: Menus, dialogs and Bedrock forms →](Menus-dialogs-and-Bedrock-forms.md) |
+|:---|:---:|---:|

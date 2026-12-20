@@ -1,3 +1,6 @@
+| [← Previous: Bombs](Bombs) | Page 20 of 120 · Modules | [Next: Events →](Events) |
+|:---|:---:|---:|
+
 Gangs: roles, invites, chat/ally-chat, bank, upgrades, diplomacy, HQ/rally, bounties, leveling, and top.
 
 Module id `gangs` in `config.yml` · config `gangs.yml`
@@ -133,3 +136,8 @@ Keys from the default `gangs.yml`, with the comment written above each key. See 
 | `upgrades.procs.cost`               | `"5000 * pow(2, level)"`             |                                                                                                                                                                                                |
 | `upgrades.procs.target`             | `procs`                              |                                                                                                                                                                                                |
 | `upgrades.procs.value`              | `"level * 0.03"`                     |                                                                                                                                                                                                |
+
+---
+
+| [← Previous: Bombs](Bombs) | Page 20 of 120 · Modules | [Next: Events →](Events) |
+|:---|:---:|---:|

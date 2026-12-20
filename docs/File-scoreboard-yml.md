@@ -1,3 +1,6 @@
+| [← Previous: robots.yml](File-robots-yml.md) | Page 111 of 120 · Default files | [Next: settings.yml →](File-settings-yml.md) |
+|:---|:---:|---:|
+
 # ApplePrison sidebar scoreboard.
     # Every line and title takes MiniMessage (<gold>, <gradient:...>), legacy (&6) colours,
     # ApplePrison placeholders (%appleprison_rank%, %appleprison_balance_tokens%...) and PlaceholderAPI ones.
@@ -66,3 +69,8 @@
         lines:
           - "<gray>Online <white>%server_online%"
           - "<gray>TPS <white>%server_tps_1%"
+
+---
+
+| [← Previous: robots.yml](File-robots-yml.md) | Page 111 of 120 · Default files | [Next: settings.yml →](File-settings-yml.md) |
+|:---|:---:|---:|

@@ -1,3 +1,6 @@
+| [← Previous: commands.yml](File-commands-yml) | Page 68 of 120 · Default files | [Next: icons.yml →](File-icons-yml) |
+|:---|:---:|---:|
+
 # ApplePrison messages (English). Translations live in lang/<code>.yml - every key you leave out there falls back
     # to this file. All text is MiniMessage (https://docs.advntr.dev/minimessage/format.html); &-colour codes work too.
     # <prefix> inserts the prefix below. A line starting with [actionbar] or [title] (title|subtitle) is shown there.
@@ -1380,3 +1383,8 @@
       admin-stopped: "<prefix>&7Black-light stopped."
       admin-next: "<prefix>&7Next black-light set to &#E0B0FF{days} &7days from now."
       reloaded: "<prefix>&#80FF00Reloaded Black-Light configs."
+
+---
+
+| [← Previous: commands.yml](File-commands-yml) | Page 68 of 120 · Default files | [Next: icons.yml →](File-icons-yml) |
+|:---|:---:|---:|

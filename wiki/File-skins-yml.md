@@ -1,3 +1,6 @@
+| [← Previous: shop.yml](File-shop-yml) | Page 114 of 120 · Default files | [Next: sockets.yml →](File-sockets-yml) |
+|:---|:---:|---:|
+
 # Pickaxe skins. Each one uses the ApplePrison resource pack (resourcepack/ in the download):
     #   model: item model id (1.21.4+ clients)   custom-model-data: fallback for older clients and Geyser mappings
     # Unlock with a permission or buy them with a currency. Skins with no permission and cost 0 are free.
@@ -125,3 +128,8 @@
         equipped: {name: "{skin} <green>(equipped)", lore: ["", "<green>Equipped - click to remove"]}
         owned: {name: "{skin}", lore: ["", "<yellow>Click to equip"]}
         locked: {name: "{skin} <red>(locked)", lore: ["", "<gray>Cost: {cost}", "<gray>Needs pickaxe level {level}", "<yellow>Click to buy"]}
+
+---
+
+| [← Previous: shop.yml](File-shop-yml) | Page 114 of 120 · Default files | [Next: sockets.yml →](File-sockets-yml) |
+|:---|:---:|---:|

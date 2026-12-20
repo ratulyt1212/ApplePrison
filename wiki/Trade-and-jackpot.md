@@ -1,3 +1,6 @@
+| [← Previous: Milestones](Milestones) | Page 50 of 120 · Modules | [Next: Ascension →](Ascension) |
+|:---|:---:|---:|
+
 Player-to-Player Safe Trading (/trade) & High-Stakes Jackpot Arena (/jackpot), integrated with CasinoModule's Coinflip Arena (/cf). Folia, Paper, Java 1.21.6+ Native Dialog, Chest GUI, and Bedrock/Geyser compatible.
 
 Module id `trade` in `config.yml` · config `trade.yml`
@@ -44,3 +47,8 @@ Keys from the default `trade.yml`, with the comment written above each key. See 
 | `jackpot.tax-percent`           | `5.0`       |                                      |
 | `jackpot.round-seconds`         | `60`        |                                      |
 | `jackpot.quick-bets`            | `(section)` |                                      |
+
+---
+
+| [← Previous: Milestones](Milestones) | Page 50 of 120 · Modules | [Next: Ascension →](Ascension) |
+|:---|:---:|---:|

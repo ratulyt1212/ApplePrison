@@ -1,3 +1,6 @@
+| [← Previous: Player vaults](Player-vaults) | Page 37 of 120 · Modules | [Next: Mine bosses →](Mine-bosses) |
+|:---|:---:|---:|
+
 Momentum: mining without stopping builds a streak that raises multipliers tier by tier, with live BossBar HUD, ActionBar alerts, tier sounds, Dialog/GUI menus, and smooth or tier-step decay.
 
 Module id `momentum` in `config.yml` · config `momentum.yml`
@@ -64,3 +67,8 @@ Keys from the default `momentum.yml`, with the comment written above each key. S
 | `levels.inferno.bonuses`  | `{tokens: 1.35, money: 1.2, procs: 1.1}`                     |                                                                                                                                                                  |
 | `levels.inferno.bossbar`  | `(section)`                                                  |                                                                                                                                                                  |
 | `levels.inferno.sound`    | `"entity.player.levelup 0.9 1.4"`                            |                                                                                                                                                                  |
+
+---
+
+| [← Previous: Player vaults](Player-vaults) | Page 37 of 120 · Modules | [Next: Mine bosses →](Mine-bosses) |
+|:---|:---:|---:|

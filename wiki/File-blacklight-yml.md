@@ -1,3 +1,6 @@
+| [← Previous: battlepass.yml](File-battlepass-yml) | Page 76 of 120 · Default files | [Next: blackmarket.yml →](File-blackmarket-yml) |
+|:---|:---:|---:|
+
 # ==============================================================================
     #  Black-Light Event - private mines only
     #  Every few days, at night, private mines go dark: ores glow through the walls,
@@ -97,3 +100,8 @@
         SKELETON:
           - "[give] tokens 400"
           - "[give] gems 1 %chance:10"
+
+---
+
+| [← Previous: battlepass.yml](File-battlepass-yml) | Page 76 of 120 · Default files | [Next: blackmarket.yml →](File-blackmarket-yml) |
+|:---|:---:|---:|

@@ -1,3 +1,6 @@
+| [← Previous: ranks.yml](File-ranks-yml.md) | Page 109 of 120 · Default files | [Next: robots.yml →](File-robots-yml.md) |
+|:---|:---:|---:|
+
 # Rebirths: big resets with permanent rewards (see rebirth-bonus in multipliers.yml).
     enabled: true
     confirm: true
@@ -34,3 +37,8 @@
         cost: {tokens: 500000000, gems: 50000}
         reset: {rank: true, prestige: true, currencies: [money]}
         commands: ["[broadcast]<gold>{player} reached the final rebirth!"]
+
+---
+
+| [← Previous: ranks.yml](File-ranks-yml.md) | Page 109 of 120 · Default files | [Next: robots.yml →](File-robots-yml.md) |
+|:---|:---:|---:|

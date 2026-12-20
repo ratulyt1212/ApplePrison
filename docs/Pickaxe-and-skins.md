@@ -1,3 +1,6 @@
+| [← Previous: Ranks, prestiges and rebirths](Ranks-prestiges-and-rebirths.md) | Page 14 of 120 · Modules | [Next: Enchants →](Enchants.md) |
+|:---|:---:|---:|
+
 The prison pickaxe item: data, lore rendering, levels/xp, skins, soulbound protection and dupe detection.
 
 Module id `pickaxes` in `config.yml` · config `pickaxe.yml`, `skins.yml`
@@ -127,3 +130,8 @@ Keys from the default `skins.yml`, with the comment written above each key. See 
 | `menu.icons.equipped`              | `{name: "{skin} <green>(equipped)", lore: ["", "<green>Equ…` |                                                                                                                                                                                                                                                                  |
 | `menu.icons.owned`                 | `{name: "{skin}", lore: ["", "<yellow>Click to equip"]}`     |                                                                                                                                                                                                                                                                  |
 | `menu.icons.locked`                | `{name: "{skin} <red>(locked)", lore: ["", "<gray>Cost: {c…` |                                                                                                                                                                                                                                                                  |
+
+---
+
+| [← Previous: Ranks, prestiges and rebirths](Ranks-prestiges-and-rebirths.md) | Page 14 of 120 · Modules | [Next: Enchants →](Enchants.md) |
+|:---|:---:|---:|

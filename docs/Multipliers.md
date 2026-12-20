@@ -1,3 +1,6 @@
+| [← Previous: Currencies](Currencies.md) | Page 10 of 120 · Modules | [Next: History →](History.md) |
+|:---|:---:|---:|
+
 Combines every multiplier source: permission groups, prestige/rebirth bonuses, personal and global timed boosts, plus sources registered by other modules (gangs, armor, events, enchant merchants) or other plugins. Results are cached for a short time per player because this runs on every block break.
 
 Module id `multipliers` in `config.yml` · config `multipliers.yml`
@@ -74,3 +77,8 @@ Keys from the default `multipliers.yml`, with the comment written above each key
 | `boosters.factor-item.name`              | `"<light_purple><bold>x{multiplier} {target} Factor Booster"` |                                                                                                                                                                                                                                                            |
 | `boosters.factor-item.lore`              | `(section)`                                                   |                                                                                                                                                                                                                                                            |
 | `boosters.factor-item.glow`              | `true`                                                        |                                                                                                                                                                                                                                                            |
+
+---
+
+| [← Previous: Currencies](Currencies.md) | Page 10 of 120 · Modules | [Next: History →](History.md) |
+|:---|:---:|---:|

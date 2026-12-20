@@ -1,3 +1,6 @@
+| [← Previous: Events](Events.md) | Page 22 of 120 · Modules | [Next: Armor →](Armor.md) |
+|:---|:---:|---:|
+
 Robots (minions) that follow their owner and break real blocks of the mine the owner stands in. They earn only from blocks they actually break: the blocks go through the normal mining pipeline, and the tier reward is stored per productive swing until collected. Supports tier upgrades (+1 and max-upgrade), filters/sorting, pickup/salvage, robot shop, weighted generators, auto-collect, and Native Dialog + Chest GUI menus.
 
 Module id `robots` in `config.yml` · config `robots.yml`
@@ -130,3 +133,8 @@ Keys from the default `robots.yml`, with the comment written above each key. See
 | `generators.basic`                | `(section)`                                                   |                                                                                                                                                                                                                                                                    |
 | `generators.basic.item`           | `(section)`                                                   |                                                                                                                                                                                                                                                                    |
 | `generators.basic.robots`         | `(section)`                                                   |                                                                                                                                                                                                                                                                    |
+
+---
+
+| [← Previous: Events](Events.md) | Page 22 of 120 · Modules | [Next: Armor →](Armor.md) |
+|:---|:---:|---:|

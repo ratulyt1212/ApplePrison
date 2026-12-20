@@ -1,3 +1,6 @@
+| [← Previous: gangs.yml](File-gangs-yml) | Page 89 of 120 · Default files | [Next: jobs.yml →](File-jobs-yml) |
+|:---|:---:|---:|
+
 # =====================================================================
     #  ApplePrison - Transaction History Configuration (history.yml)
     # =====================================================================
@@ -18,3 +21,8 @@
       raffle: NAME_TAG
       dashboard: COMPASS
       enchant: ENCHANTED_BOOK
+
+---
+
+| [← Previous: gangs.yml](File-gangs-yml) | Page 89 of 120 · Default files | [Next: jobs.yml →](File-jobs-yml) |
+|:---|:---:|---:|

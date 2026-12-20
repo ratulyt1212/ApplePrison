@@ -1,3 +1,6 @@
+| [← Previous: Battle pass](Battle-pass) | Page 30 of 120 · Modules | [Next: Casino (coinflip) →](Casino-coinflip) |
+|:---|:---:|---:|
+
 Daily login rewards with a streak. One claim per calendar day; missing a day resets the streak. The reward list repeats after its last day.
 
 Module id `daily-rewards` in `config.yml` · config `daily.yml`
@@ -39,3 +42,8 @@ Keys from the default `daily.yml`, with the comment written above each key. See 
 | `descriptions.5` | `["<red>2 small bombs"]`                                     |                                                                                                                       |
 | `descriptions.6` | `["<gold>30m autominer"]`                                    |                                                                                                                       |
 | `descriptions.7` | `["<aqua>250 gems", "<gold>x2 token booster (30m)"]`         |                                                                                                                       |
+
+---
+
+| [← Previous: Battle pass](Battle-pass) | Page 30 of 120 · Modules | [Next: Casino (coinflip) →](Casino-coinflip) |
+|:---|:---:|---:|

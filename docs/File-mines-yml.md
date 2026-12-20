@@ -1,3 +1,6 @@
+| [← Previous: mineboss.yml](File-mineboss-yml.md) | Page 95 of 120 · Default files | [Next: mining.yml →](File-mining-yml.md) |
+|:---|:---:|---:|
+
 # Global mine settings. Every mine has its own file in mines/ (create them in-game with /mine wand + /mine create, or the Area Wizard).
     # Supported shapes: CUBOID, SPHERE, CYLINDER
     # Supported reset modes: INSTANT, GRADUAL, REGROW, WAVE
@@ -45,3 +48,8 @@
     wand:
       model: "appleprison:mine_wand"
       custom-model-data: 9319
+
+---
+
+| [← Previous: mineboss.yml](File-mineboss-yml.md) | Page 95 of 120 · Default files | [Next: mining.yml →](File-mining-yml.md) |
+|:---|:---:|---:|

@@ -1,3 +1,6 @@
+| [← Previous: bombs.yml](File-bombs-yml.md) | Page 79 of 120 · Default files | [Next: casino.yml →](File-casino-yml.md) |
+|:---|:---:|---:|
+
 # ==============================================================================
     # ApplePrison — World Bosses Configuration
     # Set spawn locations in-game with /boss setlocation <id>.
@@ -117,3 +120,8 @@
             2: ["gems give {player} 750"]
             3: ["gems give {player} 350"]
           participation: ["tokens give {player} 40000"]
+
+---
+
+| [← Previous: bombs.yml](File-bombs-yml.md) | Page 79 of 120 · Default files | [Next: casino.yml →](File-casino-yml.md) |
+|:---|:---:|---:|

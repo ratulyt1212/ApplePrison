@@ -1,3 +1,6 @@
+| [← Previous: items.yml](File-items-yml.md) | Page 71 of 120 · Default files | [Next: armor.yml →](File-armor-yml.md) |
+|:---|:---:|---:|
+
 # ==============================================================================
     #  ApplePrison  |  Prison AntiCheat & Staff Configuration (100% Editable)
     # ==============================================================================
@@ -80,3 +83,8 @@
       report-format: "&#FFD700&lREPORT &8┃ &f{reporter} &7reported &#FF6B6B{target}&7: &f{reason}"
       freeze-quit-commands:
         - "ban {player} Logged out while frozen!"
+
+---
+
+| [← Previous: items.yml](File-items-yml.md) | Page 71 of 120 · Default files | [Next: armor.yml →](File-armor-yml.md) |
+|:---|:---:|---:|

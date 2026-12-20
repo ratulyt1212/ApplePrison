@@ -1,3 +1,6 @@
+| [← Previous: Known issues in 1.1.0](Known-issues-in-1-1-0.md) | Page 61 of 120 · Developers | [Next: API reference →](API-reference.md) |
+|:---|:---:|---:|
+
 Hook into ApplePrison from your own plugin. API version 1.4.0.
 
 ## Setup
@@ -87,3 +90,8 @@ Compile against the unobfuscated jar. The `gg.appleprison.api` package keeps its
 |--------------------|---------------------------------------------------------------------------------|
 | `BreakSource`      | PLAYER, ENCHANT, BOMB, NUKE, PET, ROBOT, API                                    |
 | `TransactionCause` | Multiplied: MINING, ENCHANT, SELL, AUTOMINER, ROBOT. Others are not multiplied. |
+
+---
+
+| [← Previous: Known issues in 1.1.0](Known-issues-in-1-1-0.md) | Page 61 of 120 · Developers | [Next: API reference →](API-reference.md) |
+|:---|:---:|---:|

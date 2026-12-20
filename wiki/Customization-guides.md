@@ -1,3 +1,6 @@
+| [← Previous: Enchants](Enchants) | Page 57 of 120 · Guides | [Next: Updates and config migration →](Updates-and-config-migration) |
+|:---|:---:|---:|
+
 Common changes, step by step.
 
 ## Change the colours of the whole plugin
@@ -87,3 +90,8 @@ Add an entry to `menu.yml`. Each entry has an icon and actions. Actions use thes
 | `[actionbar] <text>`         | Action bar             |
 | `[title] <text>`             | Title                  |
 | `[kick] <text>`              | Kicks the player       |
+
+---
+
+| [← Previous: Enchants](Enchants) | Page 57 of 120 · Guides | [Next: Updates and config migration →](Updates-and-config-migration) |
+|:---|:---:|---:|

@@ -1,3 +1,6 @@
+| [← Previous: Sockets (crystals and attachments)](Sockets-crystals-and-attachments.md) | Page 35 of 120 · Modules | [Next: Player vaults →](Player-vaults.md) |
+|:---|:---:|---:|
+
 A rotating black market: every rotation a few random offers with limited stock appear. Stock and per-player purchases are shared server wide and survive restarts. Optionally only open during certain hours.
 
 Module id `black-market` in `config.yml` · config `blackmarket.yml`
@@ -74,3 +77,8 @@ Keys from the default `blackmarket.yml`, with the comment written above each key
 | `pool.autominer.give-item`       | `false`                                                      |                                                                                          |
 | `pool.autominer.commands`        | `["autominer give {player} 2h"]`                             |                                                                                          |
 | `pool.autominer.item`            | `{material: CLOCK, model: "appleprison:autominer_voucher",…` |                                                                                          |
+
+---
+
+| [← Previous: Sockets (crystals and attachments)](Sockets-crystals-and-attachments.md) | Page 35 of 120 · Modules | [Next: Player vaults →](Player-vaults.md) |
+|:---|:---:|---:|

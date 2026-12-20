@@ -1,3 +1,6 @@
+| [← Previous: API reference](API-reference) | Page 63 of 120 · Developers | [Next: API examples →](API-examples) |
+|:---|:---:|---:|
+
 Every Bukkit event ApplePrison fires, in gg.appleprison.api.event.
 
 Listen like any Bukkit event. Cancellable events respect `setCancelled(true)`. Methods with a value, like `cost(double)`, change what happens. Events fired off the main thread are async.
@@ -76,3 +79,8 @@ Every event uses short accessor names such as `player()`, `from()` and `to()`, n
 | `ScoreboardShowEvent`           | yes         | Fired before the sidebar is shown or switched for a player. Change the board id or cancel to show none.                                                                                                                                                                                                     | player(), boardId(), boardId(boardId)                                                        |
 | `SeasonResetEvent`              | no          | Fired after an admin started a new season (/ap season reset). Addons can reset their own player data for the same kinds at the same time. Offline players are reset by ApplePrison when they next join.                                                                                                     | season(), kinds()                                                                            |
 | `VaultOpenEvent`                | yes         | Fired before a player opens a player vault (/pv).                                                                                                                                                                                                                                                           | player(), vaultNumber()                                                                      |
+
+---
+
+| [← Previous: API reference](API-reference) | Page 63 of 120 · Developers | [Next: API examples →](API-examples) |
+|:---|:---:|---:|

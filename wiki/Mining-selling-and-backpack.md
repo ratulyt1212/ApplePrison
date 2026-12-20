@@ -1,3 +1,6 @@
+| [← Previous: Enchants](Enchants) | Page 16 of 120 · Modules | [Next: AntiCheat and staff →](AntiCheat-and-staff) |
+|:---|:---:|---:|
+
 The mining pipeline. Every broken mine block - by hand, enchant, bomb or nuke - goes through \#process, which counts it, applies fortune, sells it (autosell) or stores it (backpack/inventory), pays per-block rewards, levels the pickaxe, checks milestones and finally lets enchants roll (direct breaks only).
 
 Module id `mining` in `config.yml` · config `mining.yml`
@@ -110,3 +113,8 @@ Keys from the default `mining.yml`, with the comment written above each key. See
 | `milestones.at.1000000`             | `["gems give {player} 1000", "[broadcast]<gold>{player} mi…` |                                                                                                                                   |
 | `nuke`                              | `(section)`                                                  |                                                                                                                                   |
 | `nuke.max-blocks`                   | `2000000`                                                    |                                                                                                                                   |
+
+---
+
+| [← Previous: Enchants](Enchants) | Page 16 of 120 · Modules | [Next: AntiCheat and staff →](AntiCheat-and-staff) |
+|:---|:---:|---:|

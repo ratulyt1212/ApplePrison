@@ -1,3 +1,6 @@
+| [← Previous: Pets](Pets.md) | Page 29 of 120 · Modules | [Next: Daily rewards →](Daily-rewards.md) |
+|:---|:---:|---:|
+
 Seasonal battle pass: XP from mining (with a daily cap), rank-ups, prestiges, rebirths, quests and commands; a free and a premium reward track. A new season id in battlepass.yml automatically starts everyone from zero.
 
 Module id `battlepass` in `config.yml` · config `battlepass.yml`
@@ -61,3 +64,8 @@ Keys from the default `battlepass.yml`, with the comment written above each key.
 | `tiers.premium.50`             | `["pickaxe skin {player} golden", "[broadcast]<gold>{playe…` |                                                                                                                                                                                                                                                                  |
 | `menu`                         | `(section)`                                                  |                                                                                                                                                                                                                                                                  |
 | `menu.title`                   | `"<dark_gray>{season}"`                                      |                                                                                                                                                                                                                                                                  |
+
+---
+
+| [← Previous: Pets](Pets.md) | Page 29 of 120 · Modules | [Next: Daily rewards →](Daily-rewards.md) |
+|:---|:---:|---:|

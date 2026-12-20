@@ -1,3 +1,6 @@
+| [← Previous: momentum.yml](File-momentum-yml) | Page 99 of 120 · Default files | [Next: mutations.yml →](File-mutations-yml) |
+|:---|:---:|---:|
+
 # How multiplier sources combine.
     #   ADDITIVE:       1 + (a-1) + (b-1)   -> x1.5 and x2.0 give x2.5
     #   MULTIPLICATIVE: a * b              -> x1.5 and x2.0 give x3.0
@@ -65,3 +68,8 @@
           - ""
           - "<yellow>Right-click to activate"
         glow: true
+
+---
+
+| [← Previous: momentum.yml](File-momentum-yml) | Page 99 of 120 · Default files | [Next: mutations.yml →](File-mutations-yml) |
+|:---|:---:|---:|

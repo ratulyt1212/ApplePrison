@@ -1,3 +1,6 @@
+| [← Previous: Player hub menu](Player-hub-menu) | Page 53 of 120 · Modules | [Next: Scoreboard →](Scoreboard) |
+|:---|:---:|---:|
+
 In-game config studio (/studio) for server owners. Can be enabled or disabled cleanly via config.yml (modules.studio).
 
 Module id `studio` in `config.yml`
@@ -14,3 +17,8 @@ Module id `studio` in `config.yml`
 | `/studio open <category>` |                                   | `appleprison.admin.studio` | players only                             |
 | `/studio modules`         |                                   | `appleprison.admin.studio` | players only                             |
 | `/studio files [folder]`  |                                   | `appleprison.admin.studio` | players only                             |
+
+---
+
+| [← Previous: Player hub menu](Player-hub-menu) | Page 53 of 120 · Modules | [Next: Scoreboard →](Scoreboard) |
+|:---|:---:|---:|

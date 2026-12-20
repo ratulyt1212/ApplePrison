@@ -1,3 +1,6 @@
+| [← Previous: Trade and jackpot](Trade-and-jackpot) | Page 51 of 120 · Modules | [Next: Player hub menu →](Player-hub-menu) |
+|:---|:---:|---:|
+
 Rebirth Ascension Perks & Artifacts (/ascension). Permanent meta-progression unlocked on Rebirth: extra Robot slots, stronger Pet bonuses, permanent Sell/Token/Gem/Proc multipliers, Auto-Rankup / Auto-Prestige unlocks, and custom YML perks/artifacts.
 
 Module id `ascension` in `config.yml` · config `ascension.yml`
@@ -111,3 +114,8 @@ Keys from the default `ascension.yml`, with the comment written above each key. 
 | `artifacts.crown-of-ascension.min-rebirth` | `3`                                                            |              |
 | `artifacts.crown-of-ascension.currency`    | `gems`                                                         |              |
 | `artifacts.crown-of-ascension.base-cost`   | `10000`                                                        |              |
+
+---
+
+| [← Previous: Trade and jackpot](Trade-and-jackpot) | Page 51 of 120 · Modules | [Next: Player hub menu →](Player-hub-menu) |
+|:---|:---:|---:|

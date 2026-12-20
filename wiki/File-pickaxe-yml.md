@@ -1,3 +1,6 @@
+| [← Previous: pets.yml](File-pets-yml) | Page 103 of 120 · Default files | [Next: prestiges.yml →](File-prestiges-yml) |
+|:---|:---:|---:|
+
 # The prison pickaxe.
     item:
       material: DIAMOND_PICKAXE
@@ -64,3 +67,8 @@
       skin-equip: ITEM_ARMOR_EQUIP_DIAMOND
       skin-unlock: ENTITY_PLAYER_LEVELUP
       error: ENTITY_VILLAGER_NO
+
+---
+
+| [← Previous: pets.yml](File-pets-yml) | Page 103 of 120 · Default files | [Next: prestiges.yml →](File-prestiges-yml) |
+|:---|:---:|---:|

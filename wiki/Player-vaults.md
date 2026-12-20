@@ -1,3 +1,6 @@
+| [← Previous: Black market](Black-market) | Page 36 of 120 · Modules | [Next: Momentum →](Momentum) |
+|:---|:---:|---:|
+
 Player vaults (/pv, /pv ) with selector Dialog & GUI, custom vault names/icons, and anti-dupe lock until DB writes complete.
 
 Module id `vaults` in `config.yml` · config `vaults.yml`
@@ -35,3 +38,8 @@ Keys from the default `vaults.yml`, with the comment written above each key. See
 | `sounds.close`     | `BLOCK_CHEST_CLOSE`            |                                                                                                                      |
 | `sounds.customize` | `ENTITY_EXPERIENCE_ORB_PICKUP` |                                                                                                                      |
 | `sounds.error`     | `ENTITY_VILLAGER_NO`           |                                                                                                                      |
+
+---
+
+| [← Previous: Black market](Black-market) | Page 36 of 120 · Modules | [Next: Momentum →](Momentum) |
+|:---|:---:|---:|

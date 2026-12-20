@@ -1,3 +1,6 @@
+| [← Previous: Blacklight nights](Blacklight-nights) | Page 43 of 120 · Modules | [Next: Player settings →](Player-settings) |
+|:---|:---:|---:|
+
 ApplePrison Command Center web dashboard (JDK built-in HTTP server + SSE telemetry). Disabled by default in dashboard.yml; binds to 127.0.0.1 unless configured otherwise.
 
 Module id `dashboard` in `config.yml` · config `dashboard.yml`
@@ -17,3 +20,8 @@ Keys from the default `dashboard.yml`, with the comment written above each key. 
 | `port`          | `8765`      |                                                                                                                                                                 |
 | `token`         | `""`        |                                                                                                                                                                 |
 | `allow-actions` | `true`      | Allow the reload and give-currency buttons.                                                                                                                     |
+
+---
+
+| [← Previous: Blacklight nights](Blacklight-nights) | Page 43 of 120 · Modules | [Next: Player settings →](Player-settings) |
+|:---|:---:|---:|

@@ -1,3 +1,6 @@
+| [← Previous: currencies.yml](File-currencies-yml) | Page 83 of 120 · Default files | [Next: dashboard.yml →](File-dashboard-yml) |
+|:---|:---:|---:|
+
 # Daily login rewards. Claim once per day with /daily; missing a day resets the streak. Days repeat after the last one.
     timezone: UTC
     menu:
@@ -18,3 +21,8 @@
       5: ["<red>2 small bombs"]
       6: ["<gold>30m autominer"]
       7: ["<aqua>250 gems", "<gold>x2 token booster (30m)"]
+
+---
+
+| [← Previous: currencies.yml](File-currencies-yml) | Page 83 of 120 · Default files | [Next: dashboard.yml →](File-dashboard-yml) |
+|:---|:---:|---:|

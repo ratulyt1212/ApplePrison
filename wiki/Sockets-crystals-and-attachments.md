@@ -1,3 +1,6 @@
+| [← Previous: World bosses](World-bosses) | Page 34 of 120 · Modules | [Next: Black market →](Black-market) |
+|:---|:---:|---:|
+
 Crystals and attachments: socketable items that give the pickaxe permanent multipliers (any currency, blocks, xp, procs, passxp). Apply them by dropping the item onto the pickaxe in your inventory, or through /sockets (which is also how Bedrock players do it). Pickaxe level decides how many crystal slots it has.
 
 Module id `sockets` in `config.yml` · config `sockets.yml`
@@ -66,3 +69,8 @@ Keys from the default `sockets.yml`, with the comment written above each key. Se
 | `sounds.apply`                | `BLOCK_AMETHYST_BLOCK_PLACE`                                 |                                                                                                                                                                                            |
 | `sounds.remove`               | `BLOCK_AMETHYST_BLOCK_BREAK`                                 |                                                                                                                                                                                            |
 | `sounds.error`                | `ENTITY_VILLAGER_NO`                                         |                                                                                                                                                                                            |
+
+---
+
+| [← Previous: World bosses](World-bosses) | Page 34 of 120 · Modules | [Next: Black market →](Black-market) |
+|:---|:---:|---:|

@@ -1,3 +1,6 @@
+| [← Previous: Daily rewards](Daily-rewards) | Page 31 of 120 · Modules | [Next: Raffle →](Raffle) |
+|:---|:---:|---:|
+
 Casino: player-vs-player coinflips (provably fair, escrowed, animated roll, refunded after crash/quit) and a house double-or-nothing game. Payouts are exact transfers - multipliers never touch gambling money.
 
 Module id `casino` in `config.yml` · config `casino.yml`
@@ -55,3 +58,8 @@ Keys from the default `casino.yml`, with the comment written above each key. See
 | `house.cooldown-seconds`       | `3`                      |                                                                                     |
 | `menu`                         | `(section)`              |                                                                                     |
 | `menu.title`                   | `"<dark_gray>Coinflips"` |                                                                                     |
+
+---
+
+| [← Previous: Daily rewards](Daily-rewards) | Page 31 of 120 · Modules | [Next: Raffle →](Raffle) |
+|:---|:---:|---:|

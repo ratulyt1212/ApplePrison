@@ -1,3 +1,6 @@
+| [← Previous: History](History.md) | Page 12 of 120 · Modules | [Next: Ranks, prestiges and rebirths →](Ranks-prestiges-and-rebirths.md) |
+|:---|:---:|---:|
+
 Public mines: definition, resetting, holograms, effects, access rules, admin commands and the /mines menu.
 
 Module id `mines` in `config.yml` · config `mines.yml`, `mines/example.yml`
@@ -123,3 +126,8 @@ Keys from the default `mines/example.yml`, with the comment written above each k
 | `hologram`          | `(section)`                                                  |                                                                                                                                                                           |
 | `hologram.enabled`  | `true`                                                       |                                                                                                                                                                           |
 | `hologram.location` | `{world: world, x: 15.5, y: 74, z: -2.5}`                    |                                                                                                                                                                           |
+
+---
+
+| [← Previous: History](History.md) | Page 12 of 120 · Modules | [Next: Ranks, prestiges and rebirths →](Ranks-prestiges-and-rebirths.md) |
+|:---|:---:|---:|

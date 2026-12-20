@@ -1,3 +1,6 @@
+| [← Previous: tournaments.yml](File-tournaments-yml.md) | Page 117 of 120 · Default files | [Next: vaults.yml →](File-vaults-yml.md) |
+|:---|:---:|---:|
+
 # ==============================================================================
     # ApplePrison — Player Trade & Jackpot Arena (/trade, /jackpot)
     # ==============================================================================
@@ -41,3 +44,8 @@
         - 25000
         - 100000
         - 500000
+
+---
+
+| [← Previous: tournaments.yml](File-tournaments-yml.md) | Page 117 of 120 · Default files | [Next: vaults.yml →](File-vaults-yml.md) |
+|:---|:---:|---:|

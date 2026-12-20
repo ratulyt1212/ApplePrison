@@ -1,3 +1,6 @@
+| [← Previous: Studio (in-game editor)](Studio-in-game-editor) | Page 54 of 120 · Modules | [Next: Discord →](Discord) |
+|:---|:---:|---:|
+
 Sidebar scoreboard driven by scoreboard.yml. Each board picks players by world, region-free permission and priority; titles can animate; every line takes MiniMessage, legacy colours, ApplePrison and PlaceholderAPI placeholders. Players hide it with /scoreboard toggle (kept in their profile).
 
 Module id `scoreboard` in `config.yml` · config `scoreboard.yml`
@@ -51,3 +54,8 @@ Keys from the default `scoreboard.yml`, with the comment written above each key.
 | `boards.staff.permission`             | `"appleprison.scoreboard.staff"` |                                                                                                                                                                                                                                                |
 | `boards.staff.title`                  | `"<red><bold>Staff"`             |                                                                                                                                                                                                                                                |
 | `boards.staff.lines`                  | `(section)`                      |                                                                                                                                                                                                                                                |
+
+---
+
+| [← Previous: Studio (in-game editor)](Studio-in-game-editor) | Page 54 of 120 · Modules | [Next: Discord →](Discord) |
+|:---|:---:|---:|

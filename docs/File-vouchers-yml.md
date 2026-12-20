@@ -1,3 +1,6 @@
+| [← Previous: vaults.yml](File-vaults-yml.md) | Page 119 of 120 · Default files | [Next: mines/example.yml →](File-mines-example-yml.md) |
+|:---|:---:|---:|
+
 # ==============================================================================
     # ApplePrison - Custom Vouchers
     # Commands:
@@ -121,3 +124,8 @@
         broadcast: "<prefix>&f{player} &#80FF00redeemed {name}&#80FF00!"
         actions:
           - "[console] tokens give {player} 50000"
+
+---
+
+| [← Previous: vaults.yml](File-vaults-yml.md) | Page 119 of 120 · Default files | [Next: mines/example.yml →](File-mines-example-yml.md) |
+|:---|:---:|---:|

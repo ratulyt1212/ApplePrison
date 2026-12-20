@@ -1,3 +1,6 @@
+| [← Previous: mining.yml](File-mining-yml) | Page 97 of 120 · Default files | [Next: momentum.yml →](File-momentum-yml) |
+|:---|:---:|---:|
+
 # ==============================================================================
     # ApplePrison - Daily Mine Modifiers (/modifiers)
     # Every day at reset-time a few modifiers are drawn from the pool below and announced.
@@ -171,3 +174,8 @@
         weight: 5
         target: blocks
         multiplier: 1.25
+
+---
+
+| [← Previous: mining.yml](File-mining-yml) | Page 97 of 120 · Default files | [Next: momentum.yml →](File-momentum-yml) |
+|:---|:---:|---:|

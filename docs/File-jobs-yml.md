@@ -1,3 +1,6 @@
+| [← Previous: history.yml](File-history-yml.md) | Page 90 of 120 · Default files | [Next: leaderboards.yml →](File-leaderboards-yml.md) |
+|:---|:---:|---:|
+
 # Jobs (/jobs). Players join up to max-jobs jobs, earn job XP from that job's activities and level up.
     # xp: activity type -> XP per unit. Types are the quest objective types (MINE_BLOCKS, MINE_BLOCK, EARN, SELL,
     #   ENCHANT_PROCS, USE_BOMB, KILL_BOSS, COLLECT_ROBOTS, PLAYTIME ...). Narrow one down with TYPE|subject, for example
@@ -79,3 +82,8 @@
           at:
             15: ["robots givegenerator {player} basic 1"]
             30: ["robots give {player} diamond"]
+
+---
+
+| [← Previous: history.yml](File-history-yml.md) | Page 90 of 120 · Default files | [Next: leaderboards.yml →](File-leaderboards-yml.md) |
+|:---|:---:|---:|

@@ -1,3 +1,6 @@
+| [← Previous: Shop](Shop) | Page 28 of 120 · Modules | [Next: Battle pass →](Battle-pass) |
+|:---|:---:|---:|
+
 Pets: companions that give multipliers while equipped and follow the player as floating PlayerHead displays. Supports rarities, leveling via mining XP or currency, prestiging, skins, and hatchable Mystery Eggs. An equipped pet also mines blocks around its owner, but only inside a mine or private mine the owner can use.
 
 Module id `pets` in `config.yml` · config `pets.yml`
@@ -144,3 +147,8 @@ Keys from the default `pets.yml`, with the comment written above each key. See [
 | `pets.warden.head-texture`        | `"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJl…` |                                                                                                                                                                                                                                                                    |
 | `pets.warden.bonuses`             | `{tokens: 1.45, gems: 1.35, procs: 1.15}`                    |                                                                                                                                                                                                                                                                    |
 | `pets.warden.mining-blocks`       | `3`                                                          |                                                                                                                                                                                                                                                                    |
+
+---
+
+| [← Previous: Shop](Shop) | Page 28 of 120 · Modules | [Next: Battle pass →](Battle-pass) |
+|:---|:---:|---:|

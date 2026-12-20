@@ -1,3 +1,6 @@
+| [← Previous: multipliers.yml](File-multipliers-yml.md) | Page 100 of 120 · Default files | [Next: orbs.yml →](File-orbs-yml.md) |
+|:---|:---:|---:|
+
 # ==============================================================================
     # ApplePrison - Mine Mutations
     # Every so often one block type in a mine "mutates" for a few minutes. While it
@@ -153,3 +156,8 @@
             actions:
               - "[give] tokens 5000"
               - "[give] gems 100"
+
+---
+
+| [← Previous: multipliers.yml](File-multipliers-yml.md) | Page 100 of 120 · Default files | [Next: orbs.yml →](File-orbs-yml.md) |
+|:---|:---:|---:|

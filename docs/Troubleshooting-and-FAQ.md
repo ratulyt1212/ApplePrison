@@ -1,3 +1,6 @@
+| [← Previous: Updates and config migration](Updates-and-config-migration.md) | Page 59 of 120 · Guides | [Next: Known issues in 1.1.0 →](Known-issues-in-1-1-0.md) |
+|:---|:---:|---:|
+
 Tools that find problems, and answers to common questions.
 
 ## Tools
@@ -45,3 +48,8 @@ Preload the world `appleprison_pmines`.
 ### Scoreboard does not show on Folia.
 
 The scoreboard module is idle on Folia.
+
+---
+
+| [← Previous: Updates and config migration](Updates-and-config-migration.md) | Page 59 of 120 · Guides | [Next: Known issues in 1.1.0 →](Known-issues-in-1-1-0.md) |
+|:---|:---:|---:|

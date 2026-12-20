@@ -1,3 +1,6 @@
+| [← Previous: casino.yml](File-casino-yml.md) | Page 81 of 120 · Default files | [Next: currencies.yml →](File-currencies-yml.md) |
+|:---|:---:|---:|
+
 # =====================================================================
     #  Block Collections (/collections)
     #  Every block a player mines is an album entry. Counts come from the same
@@ -161,3 +164,8 @@
         tier: 3
         amount: 20
         rewards: ["[give] gems 1000"]
+
+---
+
+| [← Previous: casino.yml](File-casino-yml.md) | Page 81 of 120 · Default files | [Next: currencies.yml →](File-currencies-yml.md) |
+|:---|:---:|---:|

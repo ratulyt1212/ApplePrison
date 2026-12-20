@@ -1,3 +1,6 @@
+| [← Previous: dashboard.yml](File-dashboard-yml) | Page 85 of 120 · Default files | [Next: enchants.yml →](File-enchants-yml) |
+|:---|:---:|---:|
+
 # ==============================================================================
     # ApplePrison — Discord Webhook & Live Leaderboard Configuration
     # Enable module in config.yml (modules.discord: true) and paste your webhook URL(s).
@@ -209,3 +212,8 @@
         title: "📢 {title}"
         description: "{message}"
         color: "#2DD4BF"
+
+---
+
+| [← Previous: dashboard.yml](File-dashboard-yml) | Page 85 of 120 · Default files | [Next: enchants.yml →](File-enchants-yml) |
+|:---|:---:|---:|

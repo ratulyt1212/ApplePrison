@@ -1,3 +1,6 @@
+| [← Previous: Powerup orbs](Powerup-orbs.md) | Page 49 of 120 · Modules | [Next: Trade and jackpot →](Trade-and-jackpot.md) |
+|:---|:---:|---:|
+
 Global Block Milestones & Community Goals (/milestones). Server-wide block counter persisted in KeyValueStore that automatically triggers configurable Frenzy Events, Boss Raids, Key-All commands, currency payouts, and top-contributor rewards.
 
 Module id `milestones` in `config.yml` · config `milestones.yml`
@@ -88,3 +91,8 @@ Keys from the default `milestones.yml`, with the comment written above each key.
 | `goals.mega-frenzy.top-rewards`         | `(section)`                                                  |              |
 | `goals.mega-frenzy.broadcast`           | `"&#B36BFF[Milestones] &fMEGA GOAL {goal} &freached ({bloc…` |              |
 | `goals.mega-frenzy.sound`               | `UI_TOAST_CHALLENGE_COMPLETE`                                |              |
+
+---
+
+| [← Previous: Powerup orbs](Powerup-orbs.md) | Page 49 of 120 · Modules | [Next: Trade and jackpot →](Trade-and-jackpot.md) |
+|:---|:---:|---:|

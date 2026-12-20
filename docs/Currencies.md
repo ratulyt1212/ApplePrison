@@ -1,3 +1,6 @@
+| [← Previous: Menus, dialogs and Bedrock forms](Menus-dialogs-and-Bedrock-forms.md) | Page 9 of 120 · Modules | [Next: Multipliers →](Multipliers.md) |
+|:---|:---:|---:|
+
 Money, tokens, gems and any number of custom currencies. "money" can either be ApplePrison's own Vault economy or delegate to an existing economy plugin (EssentialsX, CMI...).
 
 Module id `currencies` in `config.yml` · config `currencies.yml`
@@ -93,3 +96,8 @@ Keys from the default `currencies.yml`, with the comment written above each key.
 | `exchange.rates.money-to-tokens`     | `(section)`                              |                                                                                                                                                                                                                                                                    |
 | `exchange.rates.tokens-to-gems`      | `(section)`                              |                                                                                                                                                                                                                                                                    |
 | `exchange.rates.gems-to-tokens`      | `(section)`                              |                                                                                                                                                                                                                                                                    |
+
+---
+
+| [← Previous: Menus, dialogs and Bedrock forms](Menus-dialogs-and-Bedrock-forms.md) | Page 9 of 120 · Modules | [Next: Multipliers →](Multipliers.md) |
+|:---|:---:|---:|

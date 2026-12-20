@@ -1,3 +1,6 @@
+| [← Previous: Casino (coinflip)](Casino-coinflip) | Page 32 of 120 · Modules | [Next: World bosses →](World-bosses) |
+|:---|:---:|---:|
+
 Timed raffles: players buy tickets into a pool, one ticket wins a share of it when the timer ends and the rest is removed from the economy. Round changes are synchronized: on Folia players buy from different threads. The round is saved after every purchase, so a restart never loses tickets or money.
 
 Module id `raffle` in `config.yml` · config `raffle.yml`
@@ -38,3 +41,8 @@ Keys from the default `raffle.yml`, with the comment written above each key. See
 | `limits.count-alts-by-ip` | `true`                | accounts from the same IP share the per-player limit (bypass: appleprison.raffle.bypass)     |
 | `menu`                    | `(section)`           |                                                                                              |
 | `menu.title`              | `"<dark_gray>Raffle"` |                                                                                              |
+
+---
+
+| [← Previous: Casino (coinflip)](Casino-coinflip) | Page 32 of 120 · Modules | [Next: World bosses →](World-bosses) |
+|:---|:---:|---:|

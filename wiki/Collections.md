@@ -1,3 +1,6 @@
+| [← Previous: Mine mutations](Mine-mutations) | Page 40 of 120 · Modules | [Next: Daily modifiers →](Daily-modifiers) |
+|:---|:---:|---:|
+
 Block Collections: an album of every block a player has mined (read from MiningModule's mined: counters, so nothing is counted twice) plus drops that other modules report through \#recordDrop. Each entry climbs reward tiers and the album as a whole has milestones. Everything works on the in-memory profile counters: no file IO happens while mining.
 
 Module id `collections` in `config.yml` · config `collections.yml`
@@ -106,3 +109,8 @@ Keys from the default `collections.yml`, with the comment written above each key
 | `milestones.tier3-20.tier`       | `3`                                                          |                                                                                                                                                                                                                                                                           |
 | `milestones.tier3-20.amount`     | `20`                                                         |                                                                                                                                                                                                                                                                           |
 | `milestones.tier3-20.rewards`    | `["[give] gems 1000"]`                                       |                                                                                                                                                                                                                                                                           |
+
+---
+
+| [← Previous: Mine mutations](Mine-mutations) | Page 40 of 120 · Modules | [Next: Daily modifiers →](Daily-modifiers) |
+|:---|:---:|---:|

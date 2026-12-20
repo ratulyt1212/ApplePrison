@@ -1,3 +1,6 @@
+| [← Previous: skins.yml](File-skins-yml.md) | Page 115 of 120 · Default files | [Next: tournaments.yml →](File-tournaments-yml.md) |
+|:---|:---:|---:|
+
 # Crystals and attachments. Drop one onto your pickaxe in your inventory or use /sockets.
     # Bonus targets: any currency, blocks, xp, procs, passxp. Variables for slots: level (pickaxe level)
     crystal-slots: "min(5, 1 + floor(level / 50))"
@@ -42,3 +45,8 @@
       apply: BLOCK_AMETHYST_BLOCK_PLACE
       remove: BLOCK_AMETHYST_BLOCK_BREAK
       error: ENTITY_VILLAGER_NO
+
+---
+
+| [← Previous: skins.yml](File-skins-yml.md) | Page 115 of 120 · Default files | [Next: tournaments.yml →](File-tournaments-yml.md) |
+|:---|:---:|---:|

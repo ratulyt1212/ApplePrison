@@ -1,3 +1,6 @@
+| [← Previous: milestones.yml](File-milestones-yml) | Page 94 of 120 · Default files | [Next: mines.yml →](File-mines-yml) |
+|:---|:---:|---:|
+
 # ==============================================================================
     # ApplePrison - Mine Bosses (/mineboss)
     # A prison has pickaxes, not swords, so a mine boss is a MINING RACE.
@@ -249,3 +252,8 @@
             chance: 2
             announce: true
             actions: ["[give] gems 2500", "[booster] money 2 30m"]
+
+---
+
+| [← Previous: milestones.yml](File-milestones-yml) | Page 94 of 120 · Default files | [Next: mines.yml →](File-mines-yml) |
+|:---|:---:|---:|

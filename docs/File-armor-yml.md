@@ -1,3 +1,6 @@
+| [← Previous: anticheat.yml](File-anticheat-yml.md) | Page 72 of 120 · Default files | [Next: ascension.yml →](File-ascension-yml.md) |
+|:---|:---:|---:|
+
 # ==============================================================================
     # ApplePrison - Animated Armor Sets
     # bonuses: pieces worn -> target -> multiplier (currencies, blocks, xp, procs)
@@ -384,3 +387,8 @@
             blocks: 1.35
             xp: 1.75
             procs: 1.35
+
+---
+
+| [← Previous: anticheat.yml](File-anticheat-yml.md) | Page 72 of 120 · Default files | [Next: ascension.yml →](File-ascension-yml.md) |
+|:---|:---:|---:|

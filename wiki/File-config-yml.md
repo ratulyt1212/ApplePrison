@@ -1,3 +1,6 @@
+| [← Previous: Default files](Default-files) | Page 66 of 120 · Default files | [Next: commands.yml →](File-commands-yml) |
+|:---|:---:|---:|
+
 # ============================================================
     #  LICENSE KEY (required)
     #  1. Join the AP Development Discord and type /mylicenses
@@ -215,3 +218,8 @@
     placeholders:
       no-gang: ""
       empty-top: "-"
+
+---
+
+| [← Previous: Default files](Default-files) | Page 66 of 120 · Default files | [Next: commands.yml →](File-commands-yml) |
+|:---|:---:|---:|

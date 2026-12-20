@@ -1,3 +1,6 @@
+| [← Previous: Momentum](Momentum.md) | Page 38 of 120 · Modules | [Next: Mine mutations →](Mine-mutations.md) |
+|:---|:---:|---:|
+
 Mine bosses, beaten by mining instead of fighting. Every block broken inside a mine fills that mine's boss meter. A full meter wakes a stone giant above the mine: it can't be hurt by weapons and never attacks. Every block mined in the mine chips its health, and glowing weak-spot blocks hidden in the mine take a big chunk each. The boss fights back by hardening (mining does less until a weak spot breaks), healing and growing new weak spots. Everyone who mined is rewarded by their share when it falls.
 
 Module id `mine-bosses` in `config.yml` · config `mineboss.yml`
@@ -107,3 +110,8 @@ Keys from the default `mineboss.yml`, with the comment written above each key. S
 | `bosses.stone_colossus.rewards`            | `(section)`                                                  |                                                                                                                                                                                                                                                            |
 | `bosses.stone_colossus.top-rewards`        | `(section)`                                                  |                                                                                                                                                                                                                                                            |
 | `bosses.stone_colossus.drops`              | `(section)`                                                  |                                                                                                                                                                                                                                                            |
+
+---
+
+| [← Previous: Momentum](Momentum.md) | Page 38 of 120 · Modules | [Next: Mine mutations →](Mine-mutations.md) |
+|:---|:---:|---:|

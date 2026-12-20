@@ -1,3 +1,6 @@
+| [← Previous: Messages and languages](Messages-and-languages.md) | Page 8 of 120 · General | [Next: Currencies →](Currencies.md) |
+|:---|:---:|---:|
+
 Each menu has three looks: a native Dialog for new clients, a chest GUI, and a Bedrock form.
 
 - **Dialogs**: native menus for Paper 1.21.7+ servers and 1.21.6+ clients. Files in `dialogs/`. Settings under `menus.dialogs` in `config.yml` (`min-protocol`, `max-buttons`, `columns`, `confirm`, `input`).
@@ -70,3 +73,8 @@ Each menu has three looks: a native Dialog for new clients, a chest GUI, and a B
 ## Customizing the hub menu
 
 `/menu` (also `/hub` and `/prison`) opens the player hub. Its entries are in `menu.yml`. Players can change their own menu look with `/menu customize`.
+
+---
+
+| [← Previous: Messages and languages](Messages-and-languages.md) | Page 8 of 120 · General | [Next: Currencies →](Currencies.md) |
+|:---|:---:|---:|

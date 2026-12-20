@@ -1,3 +1,6 @@
+| [← Previous: menu.yml](File-menu-yml.md) | Page 93 of 120 · Default files | [Next: mineboss.yml →](File-mineboss-yml.md) |
+|:---|:---:|---:|
+
 # ==============================================================================
     # ApplePrison — Global Block Milestones & Community Goals (/milestones)
     # ==============================================================================
@@ -104,3 +107,8 @@
             - "gems give {player} 2500"
         broadcast: "&#B36BFF[Milestones] &fMEGA GOAL {goal} &freached ({blocks} blocks)! 1-Hour Token Rush active!"
         sound: UI_TOAST_CHALLENGE_COMPLETE
+
+---
+
+| [← Previous: menu.yml](File-menu-yml.md) | Page 93 of 120 · Default files | [Next: mineboss.yml →](File-mineboss-yml.md) |
+|:---|:---:|---:|

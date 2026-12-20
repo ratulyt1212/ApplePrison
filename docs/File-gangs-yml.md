@@ -1,3 +1,6 @@
+| [← Previous: events.yml](File-events-yml.md) | Page 88 of 120 · Default files | [Next: history.yml →](File-history-yml.md) |
+|:---|:---:|---:|
+
 name-regex: "[A-Za-z0-9_]{3,16}"
     max-tag-length: 6
     max-members: 5
@@ -71,3 +74,8 @@ name-regex: "[A-Za-z0-9_]{3,16}"
         cost: "5000 * pow(2, level)"
         target: procs
         value: "level * 0.03"
+
+---
+
+| [← Previous: events.yml](File-events-yml.md) | Page 88 of 120 · Default files | [Next: history.yml →](File-history-yml.md) |
+|:---|:---:|---:|

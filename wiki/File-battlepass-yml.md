@@ -1,3 +1,6 @@
+| [← Previous: autominer.yml](File-autominer-yml) | Page 75 of 120 · Default files | [Next: blacklight.yml →](File-blacklight-yml) |
+|:---|:---:|---:|
+
 # Battle pass.
     # season.mode fixed:   change season.id to start a new season (everyone starts from tier 0).
     # season.mode monthly: a new season starts by itself on the 1st of every month (season id = 2026-12).
@@ -71,3 +74,8 @@
         50: ["pickaxe skin {player} golden", "[broadcast]<gold>{player} completed the premium pass!"]
     menu:
       title: "<dark_gray>{season}"
+
+---
+
+| [← Previous: autominer.yml](File-autominer-yml) | Page 75 of 120 · Default files | [Next: blacklight.yml →](File-blacklight-yml) |
+|:---|:---:|---:|

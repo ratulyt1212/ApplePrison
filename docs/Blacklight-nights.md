@@ -1,3 +1,6 @@
+| [← Previous: Daily modifiers](Daily-modifiers.md) | Page 42 of 120 · Modules | [Next: Web dashboard →](Web-dashboard.md) |
+|:---|:---:|---:|
+
 Black-Light: every few days, at night, private mines go dark. Ores glow through the walls (client-side block displays only the viewer sees), every sell price is multiplied and optional mob waves roam the mine.
 
 Module id `blacklight` in `config.yml` · config `blacklight.yml`
@@ -85,3 +88,8 @@ Keys from the default `blacklight.yml`, with the comment written above each key.
 | `mobs.types.ZOMBIE`                     | `(section)`                                                  |                                                                                                                                                                                                                                                                    |
 | `mobs.types.SPIDER`                     | `(section)`                                                  |                                                                                                                                                                                                                                                                    |
 | `mobs.types.SKELETON`                   | `(section)`                                                  |                                                                                                                                                                                                                                                                    |
+
+---
+
+| [← Previous: Daily modifiers](Daily-modifiers.md) | Page 42 of 120 · Modules | [Next: Web dashboard →](Web-dashboard.md) |
+|:---|:---:|---:|

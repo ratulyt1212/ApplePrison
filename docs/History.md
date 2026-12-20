@@ -1,3 +1,6 @@
+| [← Previous: Multipliers](Multipliers.md) | Page 11 of 120 · Modules | [Next: Public mines →](Public-mines.md) |
+|:---|:---:|---:|
+
 Transaction history (payments, notes, admin changes, rankups, prestiges, enchant purchases). Entries are queued in memory and written to the database in batches, so logging never costs main-thread time.
 
 Module id `history` in `config.yml` · config `history.yml`
@@ -36,3 +39,8 @@ Keys from the default `history.yml`, with the comment written above each key. Se
 | `type-icons.raffle`    | `NAME_TAG`       |              |
 | `type-icons.dashboard` | `COMPASS`        |              |
 | `type-icons.enchant`   | `ENCHANTED_BOOK` |              |
+
+---
+
+| [← Previous: Multipliers](Multipliers.md) | Page 11 of 120 · Modules | [Next: Public mines →](Public-mines.md) |
+|:---|:---:|---:|

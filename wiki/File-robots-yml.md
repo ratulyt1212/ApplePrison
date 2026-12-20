@@ -1,3 +1,6 @@
+| [← Previous: rebirths.yml](File-rebirths-yml) | Page 110 of 120 · Default files | [Next: scoreboard.yml →](File-scoreboard-yml) |
+|:---|:---:|---:|
+
 # ==============================================================================
     #  ApplePrison  |  Packet-Based Minions / Robots that mine real blocks (100% Editable)
     # ==============================================================================
@@ -149,3 +152,8 @@
           iron: 25
           emerald: 10
           diamond: 5
+
+---
+
+| [← Previous: rebirths.yml](File-rebirths-yml) | Page 110 of 120 · Default files | [Next: scoreboard.yml →](File-scoreboard-yml) |
+|:---|:---:|---:|

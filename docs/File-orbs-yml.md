@@ -1,3 +1,6 @@
+| [← Previous: mutations.yml](File-mutations-yml.md) | Page 101 of 120 · Default files | [Next: pets.yml →](File-pets-yml.md) |
+|:---|:---:|---:|
+
 # ═══════════════════════════════════════════════════════════════════════════
     # ApplePrison — Mine Powerup Orbs Configuration
     # ═══════════════════════════════════════════════════════════════════════════
@@ -118,3 +121,8 @@
         currency: tokens
         amount: 50000
         weight: 5
+
+---
+
+| [← Previous: mutations.yml](File-mutations-yml.md) | Page 101 of 120 · Default files | [Next: pets.yml →](File-pets-yml.md) |
+|:---|:---:|---:|

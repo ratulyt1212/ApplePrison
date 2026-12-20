@@ -1,3 +1,6 @@
+| [← Previous: bosses.yml](File-bosses-yml.md) | Page 80 of 120 · Default files | [Next: collections.yml →](File-collections-yml.md) |
+|:---|:---:|---:|
+
 # Gambling. Payouts are exact transfers: multipliers never apply to bets or winnings.
     currencies: [money, tokens, gems]
     coinflip:
@@ -16,3 +19,8 @@
       cooldown-seconds: 3
     menu:
       title: "<dark_gray>Coinflips"
+
+---
+
+| [← Previous: bosses.yml](File-bosses-yml.md) | Page 80 of 120 · Default files | [Next: collections.yml →](File-collections-yml.md) |
+|:---|:---:|---:|

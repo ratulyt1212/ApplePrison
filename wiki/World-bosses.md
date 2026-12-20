@@ -1,3 +1,6 @@
+| [← Previous: Raffle](Raffle) | Page 33 of 120 · Modules | [Next: Sockets (crystals and attachments) →](Sockets-crystals-and-attachments) |
+|:---|:---:|---:|
+
 World bosses with multi-phase progression, packet-based abilities, custom equipment, BossDialog/BossGui (/boss), and top-damager + participation rewards.
 
 Module id `bosses` in `config.yml` · config `bosses.yml`
@@ -91,3 +94,8 @@ Keys from the default `bosses.yml`, with the comment written above each key. See
 | `bosses.frost-colossus.phases`                   | `(section)`                         |                                                                                                                                                                                  |
 | `bosses.frost-colossus.location`                 | `null`                              |                                                                                                                                                                                  |
 | `bosses.frost-colossus.rewards`                  | `(section)`                         |                                                                                                                                                                                  |
+
+---
+
+| [← Previous: Raffle](Raffle) | Page 33 of 120 · Modules | [Next: Sockets (crystals and attachments) →](Sockets-crystals-and-attachments) |
+|:---|:---:|---:|

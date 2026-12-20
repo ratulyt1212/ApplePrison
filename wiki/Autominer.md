@@ -1,3 +1,6 @@
+| [← Previous: AntiCheat and staff](AntiCheat-and-staff) | Page 18 of 120 · Modules | [Next: Bombs →](Bombs) |
+|:---|:---:|---:|
+
 AFK autominer: while a player with autominer time stands in an autominer region, their best prison pickaxe "mines" virtually every interval. Earnings use the reward mine's average block price, fortune, multipliers and the expected activations of autominer-compatible enchants. No blocks are touched, so it costs nothing.
 
 Module id `autominer` in `config.yml` · config `autominer.yml`
@@ -70,3 +73,8 @@ Keys from the default `autominer.yml`, with the comment written above each key. 
 | `voucher-item.lore`              | `["<gray>Adds <white>{time}</white> of autominer time", ""…` |                                                                                                                                                                                           |
 | `voucher-item.glow`              | `true`                                                       |                                                                                                                                                                                           |
 | `regions`                        | `{}`                                                         |                                                                                                                                                                                           |
+
+---
+
+| [← Previous: AntiCheat and staff](AntiCheat-and-staff) | Page 18 of 120 · Modules | [Next: Bombs →](Bombs) |
+|:---|:---:|---:|

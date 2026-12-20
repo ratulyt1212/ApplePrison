@@ -1,3 +1,6 @@
+| [← Previous: blacklight.yml](File-blacklight-yml.md) | Page 77 of 120 · Default files | [Next: bombs.yml →](File-bombs-yml.md) |
+|:---|:---:|---:|
+
 # Rotating black market with limited stock.
     rotation-minutes: 120
     offers-per-rotation: 4
@@ -52,3 +55,8 @@
         give-item: false
         commands: ["autominer give {player} 2h"]
         item: {material: CLOCK, model: "appleprison:autominer_voucher", custom-model-data: 9307, name: "<gold>2h Autominer"}
+
+---
+
+| [← Previous: blacklight.yml](File-blacklight-yml.md) | Page 77 of 120 · Default files | [Next: bombs.yml →](File-bombs-yml.md) |
+|:---|:---:|---:|

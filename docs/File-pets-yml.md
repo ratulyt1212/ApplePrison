@@ -1,3 +1,6 @@
+| [← Previous: orbs.yml](File-orbs-yml.md) | Page 102 of 120 · Default files | [Next: pickaxe.yml →](File-pickaxe-yml.md) |
+|:---|:---:|---:|
+
 # Pets give multipliers while equipped (one at a time) and follow you as floating companions.
     # Unlock with a permission, a pet item (/pets give), or by hatching a Pet Mystery Egg (/pets egg).
     menu:
@@ -132,3 +135,8 @@
         head-texture: "eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvZDc2N2E2YTBjY2UwYTQ3NDg5N2Q2YWZkMDk0OGE1NDYwMTM2YWFiYzVlZjdjYTk1MGM1ZDA3ODY2NDIzZWI2NSJ9fX0="
         bonuses: {tokens: 1.45, gems: 1.35, procs: 1.15}
         mining-blocks: 3
+
+---
+
+| [← Previous: orbs.yml](File-orbs-yml.md) | Page 102 of 120 · Default files | [Next: pickaxe.yml →](File-pickaxe-yml.md) |
+|:---|:---:|---:|

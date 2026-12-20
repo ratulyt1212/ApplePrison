@@ -1,3 +1,6 @@
+| [← Previous: jobs.yml](File-jobs-yml) | Page 91 of 120 · Default files | [Next: menu.yml →](File-menu-yml) |
+|:---|:---:|---:|
+
 # ==============================================================================
     # ApplePrison - Leaderboards Configuration
     # ==============================================================================
@@ -53,3 +56,8 @@
         enabled: true
         display: "Gems"
         icon: DIAMOND
+
+---
+
+| [← Previous: jobs.yml](File-jobs-yml) | Page 91 of 120 · Default files | [Next: menu.yml →](File-menu-yml) |
+|:---|:---:|---:|

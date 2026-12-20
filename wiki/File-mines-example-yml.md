@@ -1,3 +1,6 @@
+| [← Previous: vouchers.yml](File-vouchers-yml) | Page 120 of 120 · Default files | End of the wiki → |
+|:---|:---:|---:|
+
 # Example mine file (this file named "example" is never loaded). Mines are normally created in-game:
     #   /mine wand  ->  select two corners  ->  /mine create a  ->  /mine panel a
     display-name: "<green>Mine A"
@@ -27,3 +30,8 @@
     hologram:
       enabled: true
       location: {world: world, x: 15.5, y: 74, z: -2.5}
+
+---
+
+| [← Previous: vouchers.yml](File-vouchers-yml) | Page 120 of 120 · Default files | End of the wiki → |
+|:---|:---:|---:|

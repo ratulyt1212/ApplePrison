@@ -1,3 +1,6 @@
+| [← Previous: icons.yml](File-icons-yml.md) | Page 70 of 120 · Default files | [Next: anticheat.yml →](File-anticheat-yml.md) |
+|:---|:---:|---:|
+
 # Custom items: tools, armor, keys and boxes. Give them with "[item] <id> [amount]" in any reward list
     # (battle pass, quests, jobs, crates, milestones...) or with /ap give <player> <id> [amount].
     # More files with an "items:" section can go in plugins/ApplePrison/items/.
@@ -52,3 +55,8 @@
         custom-model-data: 9311
         name: "<gold><bold>Robot Box"
         lore: ["<gray>Bring it to an admin for a robot.", "<dark_gray>(Use /robots givegenerator for real generators)"]
+
+---
+
+| [← Previous: icons.yml](File-icons-yml.md) | Page 70 of 120 · Default files | [Next: anticheat.yml →](File-anticheat-yml.md) |
+|:---|:---:|---:|
