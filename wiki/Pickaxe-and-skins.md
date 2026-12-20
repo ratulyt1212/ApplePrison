@@ -31,7 +31,7 @@ Module id `pickaxes` in `config.yml` · config `pickaxe.yml`, `skins.yml`
 
 ## Configuration: `pickaxe.yml`
 
-Keys from the default `pickaxe.yml`, with the comment written above each key. See [Default files](File-pickaxe.yml) for the full file.
+Keys from the default `pickaxe.yml`, with the comment written above each key. See [Default files](File-pickaxe-yml) for the full file.
 
 
 
@@ -84,7 +84,7 @@ Keys from the default `pickaxe.yml`, with the comment written above each key. Se
 
 ## Configuration: `skins.yml`
 
-Keys from the default `skins.yml`, with the comment written above each key. See [Default files](File-skins.yml) for the full file.
+Keys from the default `skins.yml`, with the comment written above each key. See [Default files](File-skins-yml) for the full file.
 
 
 

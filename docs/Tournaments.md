@@ -19,7 +19,7 @@ Module id `tournaments` in `config.yml` · config `tournaments.yml`
 
 ## Configuration: `tournaments.yml`
 
-Keys from the default `tournaments.yml`, with the comment written above each key. See [Default files](File-tournaments.yml.md) for the full file.
+Keys from the default `tournaments.yml`, with the comment written above each key. See [Default files](File-tournaments-yml.md) for the full file.
 
 
 

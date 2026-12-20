@@ -22,7 +22,7 @@ Module id `daily-modifiers` in `config.yml` · config `modifiers.yml`
 
 ## Configuration: `modifiers.yml`
 
-Keys from the default `modifiers.yml`, with the comment written above each key. See [Default files](File-modifiers.yml) for the full file.
+Keys from the default `modifiers.yml`, with the comment written above each key. See [Default files](File-modifiers-yml) for the full file.
 
 
 

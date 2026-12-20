@@ -21,7 +21,7 @@ Module id `trade` in `config.yml` · config `trade.yml`
 
 ## Configuration: `trade.yml`
 
-Keys from the default `trade.yml`, with the comment written above each key. See [Default files](File-trade.yml) for the full file.
+Keys from the default `trade.yml`, with the comment written above each key. See [Default files](File-trade-yml) for the full file.
 
 
 

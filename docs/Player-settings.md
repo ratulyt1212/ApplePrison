@@ -19,7 +19,7 @@ Module id `settings` in `config.yml` · config `settings.yml`
 
 ## Configuration: `settings.yml`
 
-Keys from the default `settings.yml`, with the comment written above each key. See [Default files](File-settings.yml.md) for the full file.
+Keys from the default `settings.yml`, with the comment written above each key. See [Default files](File-settings-yml.md) for the full file.
 
 
 

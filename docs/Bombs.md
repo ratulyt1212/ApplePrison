@@ -20,7 +20,7 @@ Module id `bombs` in `config.yml` · config `bombs.yml`
 
 ## Configuration: `bombs.yml`
 
-Keys from the default `bombs.yml`, with the comment written above each key. See [Default files](File-bombs.yml.md) for the full file.
+Keys from the default `bombs.yml`, with the comment written above each key. See [Default files](File-bombs-yml.md) for the full file.
 
 
 

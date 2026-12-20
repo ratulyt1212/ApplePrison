@@ -18,7 +18,7 @@ Module id `leaderboards` in `config.yml` · config `leaderboards.yml`
 
 ## Configuration: `leaderboards.yml`
 
-Keys from the default `leaderboards.yml`, with the comment written above each key. See [Default files](File-leaderboards.yml.md) for the full file.
+Keys from the default `leaderboards.yml`, with the comment written above each key. See [Default files](File-leaderboards-yml.md) for the full file.
 
 
 

@@ -16,7 +16,7 @@ Module id `menu` in `config.yml` · config `menu.yml`
 
 ## Configuration: `menu.yml`
 
-Keys from the default `menu.yml`, with the comment written above each key. See [Default files](File-menu.yml.md) for the full file.
+Keys from the default `menu.yml`, with the comment written above each key. See [Default files](File-menu-yml.md) for the full file.
 
 
 

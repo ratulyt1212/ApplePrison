@@ -18,7 +18,7 @@ Module id `battlepass` in `config.yml` · config `battlepass.yml`
 
 ## Configuration: `battlepass.yml`
 
-Keys from the default `battlepass.yml`, with the comment written above each key. See [Default files](File-battlepass.yml.md) for the full file.
+Keys from the default `battlepass.yml`, with the comment written above each key. See [Default files](File-battlepass-yml.md) for the full file.
 
 
 

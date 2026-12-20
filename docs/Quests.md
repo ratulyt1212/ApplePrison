@@ -23,7 +23,7 @@ Module id `quests` in `config.yml` · config `quests.yml`
 
 ## Configuration: `quests.yml`
 
-Keys from the default `quests.yml`, with the comment written above each key. See [Default files](File-quests.yml.md) for the full file.
+Keys from the default `quests.yml`, with the comment written above each key. See [Default files](File-quests-yml.md) for the full file.
 
 
 

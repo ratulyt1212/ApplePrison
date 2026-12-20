@@ -19,7 +19,7 @@ Module id `vaults` in `config.yml` · config `vaults.yml`
 
 ## Configuration: `vaults.yml`
 
-Keys from the default `vaults.yml`, with the comment written above each key. See [Default files](File-vaults.yml) for the full file.
+Keys from the default `vaults.yml`, with the comment written above each key. See [Default files](File-vaults-yml) for the full file.
 
 
 

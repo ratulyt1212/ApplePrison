@@ -17,7 +17,7 @@ Module id `collections` in `config.yml` · config `collections.yml`
 
 ## Configuration: `collections.yml`
 
-Keys from the default `collections.yml`, with the comment written above each key. See [Default files](File-collections.yml.md) for the full file.
+Keys from the default `collections.yml`, with the comment written above each key. See [Default files](File-collections-yml.md) for the full file.
 
 
 

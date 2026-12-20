@@ -24,7 +24,7 @@ Module id `autominer` in `config.yml` · config `autominer.yml`
 
 ## Configuration: `autominer.yml`
 
-Keys from the default `autominer.yml`, with the comment written above each key. See [Default files](File-autominer.yml.md) for the full file.
+Keys from the default `autominer.yml`, with the comment written above each key. See [Default files](File-autominer-yml.md) for the full file.
 
 
 

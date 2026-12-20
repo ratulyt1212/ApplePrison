@@ -20,7 +20,7 @@ Module id `momentum` in `config.yml` · config `momentum.yml`
 
 ## Configuration: `momentum.yml`
 
-Keys from the default `momentum.yml`, with the comment written above each key. See [Default files](File-momentum.yml) for the full file.
+Keys from the default `momentum.yml`, with the comment written above each key. See [Default files](File-momentum-yml) for the full file.
 
 
 

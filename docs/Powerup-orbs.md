@@ -19,7 +19,7 @@ Module id `orbs` in `config.yml` · config `orbs.yml`
 
 ## Configuration: `orbs.yml`
 
-Keys from the default `orbs.yml`, with the comment written above each key. See [Default files](File-orbs.yml.md) for the full file.
+Keys from the default `orbs.yml`, with the comment written above each key. See [Default files](File-orbs-yml.md) for the full file.
 
 
 

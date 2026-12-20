@@ -31,7 +31,7 @@ Module id `anticheat` in `config.yml` · config `anticheat.yml`
 
 ## Configuration: `anticheat.yml`
 
-Keys from the default `anticheat.yml`, with the comment written above each key. See [Default files](File-anticheat.yml) for the full file.
+Keys from the default `anticheat.yml`, with the comment written above each key. See [Default files](File-anticheat-yml) for the full file.
 
 
 

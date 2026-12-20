@@ -64,7 +64,7 @@ Turn any module off with `false`. Use `/ap module <id> off` to do it live. Modul
 
 ## All keys
 
-Keys from the default `config.yml`, with the comment written above each key. See [Default files](File-config.yml.md) for the full file.
+Keys from the default `config.yml`, with the comment written above each key. See [Default files](File-config-yml) for the full file.
 
 
 

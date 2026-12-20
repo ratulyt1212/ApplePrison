@@ -21,7 +21,7 @@ Module id `mine-bosses` in `config.yml` · config `mineboss.yml`
 
 ## Configuration: `mineboss.yml`
 
-Keys from the default `mineboss.yml`, with the comment written above each key. See [Default files](File-mineboss.yml) for the full file.
+Keys from the default `mineboss.yml`, with the comment written above each key. See [Default files](File-mineboss-yml) for the full file.
 
 
 

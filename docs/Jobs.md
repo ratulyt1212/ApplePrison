@@ -22,7 +22,7 @@ Module id `jobs` in `config.yml` · config `jobs.yml`
 
 ## Configuration: `jobs.yml`
 
-Keys from the default `jobs.yml`, with the comment written above each key. See [Default files](File-jobs.yml.md) for the full file.
+Keys from the default `jobs.yml`, with the comment written above each key. See [Default files](File-jobs-yml.md) for the full file.
 
 
 

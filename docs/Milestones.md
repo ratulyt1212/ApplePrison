@@ -20,7 +20,7 @@ Module id `milestones` in `config.yml` · config `milestones.yml`
 
 ## Configuration: `milestones.yml`
 
-Keys from the default `milestones.yml`, with the comment written above each key. See [Default files](File-milestones.yml.md) for the full file.
+Keys from the default `milestones.yml`, with the comment written above each key. See [Default files](File-milestones-yml.md) for the full file.
 
 
 

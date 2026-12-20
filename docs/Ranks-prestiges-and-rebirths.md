@@ -36,7 +36,7 @@ Module id `progression` in `config.yml` · config `ranks.yml`, `prestiges.yml`, 
 
 ## Configuration: `ranks.yml`
 
-Keys from the default `ranks.yml`, with the comment written above each key. See [Default files](File-ranks.yml.md) for the full file.
+Keys from the default `ranks.yml`, with the comment written above each key. See [Default files](File-ranks-yml.md) for the full file.
 
 
 
@@ -79,7 +79,7 @@ Keys from the default `ranks.yml`, with the comment written above each key. See 
 
 ## Configuration: `prestiges.yml`
 
-Keys from the default `prestiges.yml`, with the comment written above each key. See [Default files](File-prestiges.yml.md) for the full file.
+Keys from the default `prestiges.yml`, with the comment written above each key. See [Default files](File-prestiges-yml.md) for the full file.
 
 
 
@@ -116,7 +116,7 @@ Keys from the default `prestiges.yml`, with the comment written above each key. 
 
 ## Configuration: `rebirths.yml`
 
-Keys from the default `rebirths.yml`, with the comment written above each key. See [Default files](File-rebirths.yml.md) for the full file.
+Keys from the default `rebirths.yml`, with the comment written above each key. See [Default files](File-rebirths-yml.md) for the full file.
 
 
 

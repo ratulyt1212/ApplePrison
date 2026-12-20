@@ -21,7 +21,7 @@ Module id `bosses` in `config.yml` · config `bosses.yml`
 
 ## Configuration: `bosses.yml`
 
-Keys from the default `bosses.yml`, with the comment written above each key. See [Default files](File-bosses.yml) for the full file.
+Keys from the default `bosses.yml`, with the comment written above each key. See [Default files](File-bosses-yml) for the full file.
 
 
 

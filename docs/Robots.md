@@ -25,7 +25,7 @@ Module id `robots` in `config.yml` · config `robots.yml`
 
 ## Configuration: `robots.yml`
 
-Keys from the default `robots.yml`, with the comment written above each key. See [Default files](File-robots.yml.md) for the full file.
+Keys from the default `robots.yml`, with the comment written above each key. See [Default files](File-robots-yml.md) for the full file.
 
 
 

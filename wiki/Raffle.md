@@ -20,7 +20,7 @@ Module id `raffle` in `config.yml` · config `raffle.yml`
 
 ## Configuration: `raffle.yml`
 
-Keys from the default `raffle.yml`, with the comment written above each key. See [Default files](File-raffle.yml) for the full file.
+Keys from the default `raffle.yml`, with the comment written above each key. See [Default files](File-raffle-yml) for the full file.
 
 
 

@@ -20,7 +20,7 @@ Module id `blacklight` in `config.yml` · config `blacklight.yml`
 
 ## Configuration: `blacklight.yml`
 
-Keys from the default `blacklight.yml`, with the comment written above each key. See [Default files](File-blacklight.yml.md) for the full file.
+Keys from the default `blacklight.yml`, with the comment written above each key. See [Default files](File-blacklight-yml.md) for the full file.
 
 
 

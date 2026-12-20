@@ -61,7 +61,7 @@ Module id `gangs` in `config.yml` · config `gangs.yml`
 
 ## Configuration: `gangs.yml`
 
-Keys from the default `gangs.yml`, with the comment written above each key. See [Default files](File-gangs.yml) for the full file.
+Keys from the default `gangs.yml`, with the comment written above each key. See [Default files](File-gangs-yml) for the full file.
 
 
 

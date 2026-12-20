@@ -4,7 +4,7 @@
 
 **General**
 - [Installation and setup](Installation-and-setup)
-- [Main config (config.yml)](Main-config-(config.yml))
+- [Main config (config.yml)](Main-config-config-yml)
 - [Commands](Commands)
 - [Permissions](Permissions)
 - [Placeholders](Placeholders)
@@ -34,10 +34,10 @@
 - [Pets](Pets)
 - [Battle pass](Battle-pass)
 - [Daily rewards](Daily-rewards)
-- [Casino (coinflip)](Casino-(coinflip))
+- [Casino (coinflip)](Casino-coinflip)
 - [Raffle](Raffle)
 - [World bosses](World-bosses)
-- [Sockets (crystals and attachments)](Sockets-(crystals-and-attachments))
+- [Sockets (crystals and attachments)](Sockets-crystals-and-attachments)
 - [Black market](Black-market)
 - [Player vaults](Player-vaults)
 - [Momentum](Momentum)
@@ -56,7 +56,7 @@
 - [Trade and jackpot](Trade-and-jackpot)
 - [Ascension](Ascension)
 - [Player hub menu](Player-hub-menu)
-- [Studio (in-game editor)](Studio-(in-game-editor))
+- [Studio (in-game editor)](Studio-in-game-editor)
 - [Scoreboard](Scoreboard)
 - [Discord](Discord)
 
@@ -67,7 +67,7 @@
 - [Customization guides](Customization-guides)
 - [Updates and config migration](Updates-and-config-migration)
 - [Troubleshooting and FAQ](Troubleshooting-and-FAQ)
-- [Known issues in 1.1.0](Known-issues-in-1.1.0)
+- [Known issues in 1.1.0](Known-issues-in-1-1-0)
 
 **Developers**
 - [Developer API](Developer-API)

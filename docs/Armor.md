@@ -22,7 +22,7 @@ Module id `armor` in `config.yml` · config `armor.yml`
 
 ## Configuration: `armor.yml`
 
-Keys from the default `armor.yml`, with the comment written above each key. See [Default files](File-armor.yml.md) for the full file.
+Keys from the default `armor.yml`, with the comment written above each key. See [Default files](File-armor-yml.md) for the full file.
 
 
 

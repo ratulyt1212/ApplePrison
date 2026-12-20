@@ -32,7 +32,7 @@ Module id `casino` in `config.yml` · config `casino.yml`
 
 ## Configuration: `casino.yml`
 
-Keys from the default `casino.yml`, with the comment written above each key. See [Default files](File-casino.yml.md) for the full file.
+Keys from the default `casino.yml`, with the comment written above each key. See [Default files](File-casino-yml.md) for the full file.
 
 
 

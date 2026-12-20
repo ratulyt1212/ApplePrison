@@ -26,7 +26,7 @@ Module id `multipliers` in `config.yml` · config `multipliers.yml`
 
 ## Configuration: `multipliers.yml`
 
-Keys from the default `multipliers.yml`, with the comment written above each key. See [Default files](File-multipliers.yml.md) for the full file.
+Keys from the default `multipliers.yml`, with the comment written above each key. See [Default files](File-multipliers-yml.md) for the full file.
 
 
 

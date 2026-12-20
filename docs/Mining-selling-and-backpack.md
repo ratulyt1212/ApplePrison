@@ -27,7 +27,7 @@ Module id `mining` in `config.yml` · config `mining.yml`
 
 ## Configuration: `mining.yml`
 
-Keys from the default `mining.yml`, with the comment written above each key. See [Default files](File-mining.yml.md) for the full file.
+Keys from the default `mining.yml`, with the comment written above each key. See [Default files](File-mining-yml.md) for the full file.
 
 
 

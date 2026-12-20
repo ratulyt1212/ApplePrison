@@ -20,7 +20,7 @@ Module id `pets` in `config.yml` · config `pets.yml`
 
 ## Configuration: `pets.yml`
 
-Keys from the default `pets.yml`, with the comment written above each key. See [Default files](File-pets.yml) for the full file.
+Keys from the default `pets.yml`, with the comment written above each key. See [Default files](File-pets-yml) for the full file.
 
 
 

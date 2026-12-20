@@ -14,7 +14,7 @@ Module id `daily-rewards` in `config.yml` · config `daily.yml`
 
 ## Configuration: `daily.yml`
 
-Keys from the default `daily.yml`, with the comment written above each key. See [Default files](File-daily.yml) for the full file.
+Keys from the default `daily.yml`, with the comment written above each key. See [Default files](File-daily-yml) for the full file.
 
 
 

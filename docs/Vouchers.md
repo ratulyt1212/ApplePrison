@@ -18,7 +18,7 @@ Module id `vouchers` in `config.yml` · config `vouchers.yml`
 
 ## Configuration: `vouchers.yml`
 
-Keys from the default `vouchers.yml`, with the comment written above each key. See [Default files](File-vouchers.yml.md) for the full file.
+Keys from the default `vouchers.yml`, with the comment written above each key. See [Default files](File-vouchers-yml.md) for the full file.
 
 
 

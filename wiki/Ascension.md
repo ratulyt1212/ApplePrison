@@ -19,7 +19,7 @@ Module id `ascension` in `config.yml` · config `ascension.yml`
 
 ## Configuration: `ascension.yml`
 
-Keys from the default `ascension.yml`, with the comment written above each key. See [Default files](File-ascension.yml) for the full file.
+Keys from the default `ascension.yml`, with the comment written above each key. See [Default files](File-ascension-yml) for the full file.
 
 
 

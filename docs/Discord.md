@@ -20,7 +20,7 @@ Module id `discord` in `config.yml` · config `discord.yml`
 
 ## Configuration: `discord.yml`
 
-Keys from the default `discord.yml`, with the comment written above each key. See [Default files](File-discord.yml.md) for the full file.
+Keys from the default `discord.yml`, with the comment written above each key. See [Default files](File-discord-yml.md) for the full file.
 
 
 

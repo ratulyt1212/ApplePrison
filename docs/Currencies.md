@@ -31,7 +31,7 @@ Module id `currencies` in `config.yml` · config `currencies.yml`
 
 ## Configuration: `currencies.yml`
 
-Keys from the default `currencies.yml`, with the comment written above each key. See [Default files](File-currencies.yml.md) for the full file.
+Keys from the default `currencies.yml`, with the comment written above each key. See [Default files](File-currencies-yml.md) for the full file.
 
 
 

@@ -18,7 +18,7 @@ Module id `mine-mutations` in `config.yml` · config `mutations.yml`
 
 ## Configuration: `mutations.yml`
 
-Keys from the default `mutations.yml`, with the comment written above each key. See [Default files](File-mutations.yml) for the full file.
+Keys from the default `mutations.yml`, with the comment written above each key. See [Default files](File-mutations-yml) for the full file.
 
 
 

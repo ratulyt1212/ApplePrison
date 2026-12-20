@@ -66,7 +66,7 @@ The `/quests create <id> <type> <amount> [DAILY|WEEKLY|MONTHLY|ONCE]` command wr
 
 
 
-Check the key names against the default `scoreboard.yml` ([Default files](File-scoreboard.yml.md)). The example shows the idea, not every option.
+Check the key names against the default `scoreboard.yml` ([Default files](File-scoreboard-yml.md)). The example shows the idea, not every option.
 
 
 

@@ -20,7 +20,7 @@ Module id `scoreboard` in `config.yml` · config `scoreboard.yml`
 
 ## Configuration: `scoreboard.yml`
 
-Keys from the default `scoreboard.yml`, with the comment written above each key. See [Default files](File-scoreboard.yml) for the full file.
+Keys from the default `scoreboard.yml`, with the comment written above each key. See [Default files](File-scoreboard-yml) for the full file.
 
 
 

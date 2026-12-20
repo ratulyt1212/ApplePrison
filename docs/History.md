@@ -15,7 +15,7 @@ Module id `history` in `config.yml` · config `history.yml`
 
 ## Configuration: `history.yml`
 
-Keys from the default `history.yml`, with the comment written above each key. See [Default files](File-history.yml.md) for the full file.
+Keys from the default `history.yml`, with the comment written above each key. See [Default files](File-history-yml.md) for the full file.
 
 
 

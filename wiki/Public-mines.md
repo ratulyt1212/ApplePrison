@@ -51,7 +51,7 @@ Module id `mines` in `config.yml` · config `mines.yml`, `mines/example.yml`
 
 ## Configuration: `mines.yml`
 
-Keys from the default `mines.yml`, with the comment written above each key. See [Default files](File-mines.yml) for the full file.
+Keys from the default `mines.yml`, with the comment written above each key. See [Default files](File-mines-yml) for the full file.
 
 
 
@@ -92,7 +92,7 @@ Keys from the default `mines.yml`, with the comment written above each key. See 
 
 ## Configuration: `mines/example.yml`
 
-Keys from the default `mines/example.yml`, with the comment written above each key. See [Default files](File-minesexample.yml) for the full file.
+Keys from the default `mines/example.yml`, with the comment written above each key. See [Default files](File-mines-example-yml) for the full file.
 
 
 

@@ -4,7 +4,7 @@ Every message is in messages.yml and the lang/ folder.
 - `lang/` has 25 translations: ar, cs, da, de, es, fr, he, hu, id, it, ja, ko, lt, nl, pl, pt_br, ro, ru, sk, sv, th, tr, uk, vi, zh_cn. Add your own file to add a language.
 - The default language is `language:` in `config.yml`. Players pick their own with `/language`.
 - `text-replacements.yml` swaps text everywhere it is shown.
-- Placeholders in messages use `{name}`. Colours use the theme tags (see [Main config](Main-config-(config.yml))).
+- Placeholders in messages use `{name}`. Colours use the theme tags (see [Main config](Main-config-config-yml.md)).
 
 ## Sections of messages.yml
 

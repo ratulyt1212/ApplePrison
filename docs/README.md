@@ -8,7 +8,7 @@
 
 ## Start here
 1. [Install the plugin](Installation-and-setup.md) and paste your license key.
-2. Pick a storage type in the [main config](Main-config-(config.yml)), or keep SQLite.
+2. Pick a storage type in the [main config](Main-config-config-yml.md), or keep SQLite.
 3. Build a mine with `/mine wizard` ([Public mines](Public-mines.md)).
 4. Change prices, ranks and enchants in their files, then run `/ap reload`.
 5. Check the setup with `/ap lint` ([Troubleshooting](Troubleshooting-and-FAQ.md)).
@@ -17,7 +17,7 @@
 
 ### General
 - [Installation and setup](Installation-and-setup.md)
-- [Main config (config.yml)](Main-config-(config.yml))
+- [Main config (config.yml)](Main-config-config-yml.md)
 - [Commands](Commands.md)
 - [Permissions](Permissions.md)
 - [Placeholders](Placeholders.md)
@@ -47,10 +47,10 @@
 - [Pets](Pets.md)
 - [Battle pass](Battle-pass.md)
 - [Daily rewards](Daily-rewards.md)
-- [Casino (coinflip)](Casino-(coinflip))
+- [Casino (coinflip)](Casino-coinflip.md)
 - [Raffle](Raffle.md)
 - [World bosses](World-bosses.md)
-- [Sockets (crystals and attachments)](Sockets-(crystals-and-attachments))
+- [Sockets (crystals and attachments)](Sockets-crystals-and-attachments.md)
 - [Black market](Black-market.md)
 - [Player vaults](Player-vaults.md)
 - [Momentum](Momentum.md)
@@ -69,7 +69,7 @@
 - [Trade and jackpot](Trade-and-jackpot.md)
 - [Ascension](Ascension.md)
 - [Player hub menu](Player-hub-menu.md)
-- [Studio (in-game editor)](Studio-(in-game-editor))
+- [Studio (in-game editor)](Studio-in-game-editor.md)
 - [Scoreboard](Scoreboard.md)
 - [Discord](Discord.md)
 
@@ -80,7 +80,7 @@
 - [Customization guides](Customization-guides.md)
 - [Updates and config migration](Updates-and-config-migration.md)
 - [Troubleshooting and FAQ](Troubleshooting-and-FAQ.md)
-- [Known issues in 1.1.0](Known-issues-in-1.1.0.md)
+- [Known issues in 1.1.0](Known-issues-in-1-1-0.md)
 
 ### Developers
 - [Developer API](Developer-API.md)

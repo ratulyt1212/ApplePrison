@@ -6,7 +6,7 @@ Module id `dashboard` in `config.yml` · config `dashboard.yml`
 
 ## Configuration: `dashboard.yml`
 
-Keys from the default `dashboard.yml`, with the comment written above each key. See [Default files](File-dashboard.yml.md) for the full file.
+Keys from the default `dashboard.yml`, with the comment written above each key. See [Default files](File-dashboard-yml.md) for the full file.
 
 
 

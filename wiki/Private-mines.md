@@ -81,7 +81,7 @@ Module id `private-mines` in `config.yml` · config `privatemines.yml`
 
 ## Configuration: `privatemines.yml`
 
-Keys from the default `privatemines.yml`, with the comment written above each key. See [Default files](File-privatemines.yml) for the full file.
+Keys from the default `privatemines.yml`, with the comment written above each key. See [Default files](File-privatemines-yml) for the full file.
 
 
 

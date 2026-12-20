@@ -16,7 +16,7 @@ Module id `black-market` in `config.yml` · config `blackmarket.yml`
 
 ## Configuration: `blackmarket.yml`
 
-Keys from the default `blackmarket.yml`, with the comment written above each key. See [Default files](File-blackmarket.yml) for the full file.
+Keys from the default `blackmarket.yml`, with the comment written above each key. See [Default files](File-blackmarket-yml) for the full file.
 
 
 

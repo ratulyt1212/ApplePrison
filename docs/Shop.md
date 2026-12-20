@@ -16,7 +16,7 @@ Module id `shop` in `config.yml` · config `shop.yml`
 
 ## Configuration: `shop.yml`
 
-Keys from the default `shop.yml`, with the comment written above each key. See [Default files](File-shop.yml.md) for the full file.
+Keys from the default `shop.yml`, with the comment written above each key. See [Default files](File-shop-yml.md) for the full file.
 
 
 

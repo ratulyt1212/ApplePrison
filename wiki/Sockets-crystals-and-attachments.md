@@ -18,7 +18,7 @@ Module id `sockets` in `config.yml` · config `sockets.yml`
 
 ## Configuration: `sockets.yml`
 
-Keys from the default `sockets.yml`, with the comment written above each key. See [Default files](File-sockets.yml.md) for the full file.
+Keys from the default `sockets.yml`, with the comment written above each key. See [Default files](File-sockets-yml) for the full file.
 
 
 
