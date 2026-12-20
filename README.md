@@ -16,11 +16,11 @@
 </p>
 
 <p align="center">
-  <a href="../../wiki"><b>Wiki</b></a> ·
-  <a href="../../wiki/Installation-and-setup"><b>Install</b></a> ·
-  <a href="../../wiki/Commands"><b>Commands</b></a> ·
-  <a href="../../wiki/Placeholders"><b>Placeholders</b></a> ·
-  <a href="../../wiki/Developer-API"><b>Developer API</b></a> ·
+  <a href="docs/README.md"><b>Wiki</b></a> ·
+  <a href="docs/Installation-and-setup.md"><b>Install</b></a> ·
+  <a href="docs/Commands.md"><b>Commands</b></a> ·
+  <a href="docs/Placeholders.md"><b>Placeholders</b></a> ·
+  <a href="docs/Developer-API.md"><b>Developer API</b></a> ·
   <a href="../../releases"><b>Download</b></a>
 </p>
 
@@ -48,7 +48,7 @@ Every feature is a module. Turn any of them off in `config.yml`, rename any comm
 3. Paste your license key into `plugins/ApplePrison/config.yml`. Get it with `/mylicenses` in the AP Development Discord.
 4. Restart, then run `/ap lint` to check your setup.
 
-The full guide is on the [wiki](../../wiki/Installation-and-setup).
+The full guide is on the [wiki](docs/Installation-and-setup.md).
 
 ## Works with
 
@@ -61,7 +61,7 @@ ApplePrisonAPI api = ApplePrisonAPI.get();
 api.currencies().give(player, "tokens", 500, TransactionCause.API);
 ```
 
-16 services and 46 Bukkit events. See the [Developer API](../../wiki/Developer-API), [API reference](../../wiki/API-reference) and [Events](../../wiki/Events) pages.
+16 services and 46 Bukkit events. See the [Developer API](docs/Developer-API.md), [API reference](docs/API-reference.md) and [Events](docs/Events.md) pages.
 
 ## License
 
