@@ -1,4 +1,4 @@
-| [← Previous: Events](Events) | Page 64 of 120 · Developers | [Next: Default files →](Default-files) |
+| [← Previous: Events](API-events) | Page 64 of 120 · Developers | [Next: Default files →](Default-files) |
 |:---|:---:|---:|
 
 Copy-ready code for the most common add-ons.
@@ -100,5 +100,5 @@ Fire a `PrisonActivityEvent`. Any quest or job with that type counts it, so owne
 
 ---
 
-| [← Previous: Events](Events) | Page 64 of 120 · Developers | [Next: Default files →](Default-files) |
+| [← Previous: Events](API-events) | Page 64 of 120 · Developers | [Next: Default files →](Default-files) |
 |:---|:---:|---:|

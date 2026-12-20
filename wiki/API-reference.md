@@ -1,4 +1,4 @@
-| [← Previous: Developer API](Developer-API) | Page 62 of 120 · Developers | [Next: Events →](Events) |
+| [← Previous: Developer API](Developer-API) | Page 62 of 120 · Developers | [Next: Events →](API-events) |
 |:---|:---:|---:|
 
 Every API interface and its methods, read from the source.
@@ -1696,5 +1696,5 @@ Plugin build information and update state.
 
 ---
 
-| [← Previous: Developer API](Developer-API) | Page 62 of 120 · Developers | [Next: Events →](Events) |
+| [← Previous: Developer API](Developer-API) | Page 62 of 120 · Developers | [Next: Events →](API-events) |
 |:---|:---:|---:|

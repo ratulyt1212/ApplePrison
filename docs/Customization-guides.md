@@ -1,4 +1,4 @@
-| [← Previous: Enchants](Enchants.md) | Page 57 of 120 · Guides | [Next: Updates and config migration →](Updates-and-config-migration.md) |
+| [← Previous: Enchants](Enchant-list.md) | Page 57 of 120 · Guides | [Next: Updates and config migration →](Updates-and-config-migration.md) |
 |:---|:---:|---:|
 
 Common changes, step by step.
@@ -93,5 +93,5 @@ Add an entry to `menu.yml`. Each entry has an icon and actions. Actions use thes
 
 ---
 
-| [← Previous: Enchants](Enchants.md) | Page 57 of 120 · Guides | [Next: Updates and config migration →](Updates-and-config-migration.md) |
+| [← Previous: Enchants](Enchant-list.md) | Page 57 of 120 · Guides | [Next: Updates and config migration →](Updates-and-config-migration.md) |
 |:---|:---:|---:|

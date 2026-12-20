@@ -61,7 +61,7 @@
 - [Discord](Discord)
 
 **Enchants**
-- [Enchants](Enchants)
+- [Enchants](Enchant-list)
 
 **Guides**
 - [Customization guides](Customization-guides)
@@ -72,7 +72,7 @@
 **Developers**
 - [Developer API](Developer-API)
 - [API reference](API-reference)
-- [Events](Events)
+- [Events](API-events)
 - [API examples](API-examples)
 
 **Default files**

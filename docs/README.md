@@ -74,7 +74,7 @@
 - [Discord](Discord.md)
 
 ### Enchants
-- [Enchants](Enchants.md)
+- [Enchants](Enchant-list.md)
 
 ### Guides
 - [Customization guides](Customization-guides.md)
@@ -85,7 +85,7 @@
 ### Developers
 - [Developer API](Developer-API.md)
 - [API reference](API-reference.md)
-- [Events](Events.md)
+- [Events](API-events.md)
 - [API examples](API-examples.md)
 
 ### Default files

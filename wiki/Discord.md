@@ -1,4 +1,4 @@
-| [← Previous: Scoreboard](Scoreboard) | Page 55 of 120 · Modules | [Next: Enchants →](Enchants) |
+| [← Previous: Scoreboard](Scoreboard) | Page 55 of 120 · Modules | [Next: Enchants →](Enchant-list) |
 |:---|:---:|---:|
 
 Full Discord webhook & auto-updating leaderboard integration. All messages, emojis, fields, footers, channels, and leaderboards are editable in discord.yml.
@@ -85,5 +85,5 @@ Keys from the default `discord.yml`, with the comment written above each key. Se
 
 ---
 
-| [← Previous: Scoreboard](Scoreboard) | Page 55 of 120 · Modules | [Next: Enchants →](Enchants) |
+| [← Previous: Scoreboard](Scoreboard) | Page 55 of 120 · Modules | [Next: Enchants →](Enchant-list) |
 |:---|:---:|---:|
