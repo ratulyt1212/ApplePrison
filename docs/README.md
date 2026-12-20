@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/ratulyt1212/ApplePrison/main/assets/banner-v4.png" alt="ApplePrison" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ratulyt1212/ApplePrison/main/assets/banner-v5.png" alt="ApplePrison" width="100%"></p>
 
 **ApplePrison** is the all-in-one prison core for Paper and Folia 1.21.4+. Mines, ranks, prestiges, rebirths, 56 pickaxe enchants, gangs, private mines, pets, robots, a scoreboard and 47 modules you can switch on and off.
 
