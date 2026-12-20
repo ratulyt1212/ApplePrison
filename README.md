@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="ApplePrison" width="100%">
+  <img src="assets/banner-v3.png" alt="ApplePrison" width="100%">
 </p>
 
 <p align="center">
@@ -67,4 +67,4 @@ api.currencies().give(player, "tokens", 500, TransactionCause.API);
 
 ApplePrison is a paid plugin. This repository holds its documentation, logo and releases. The source code is not public. Each server needs its own license key.
 
-<p align="center"><img src="assets/icon-128.png" width="64" alt=""></p>
+<p align="center"><img src="assets/icon-v3-128.png" width="64" alt=""></p>

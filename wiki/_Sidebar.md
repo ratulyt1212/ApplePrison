@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/ratulyt1212/ApplePrison/main/assets/icon-128.png" width="96"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ratulyt1212/ApplePrison/main/assets/icon-v3-128.png" width="96"></p>
 
 **[Home](Home)**
 
